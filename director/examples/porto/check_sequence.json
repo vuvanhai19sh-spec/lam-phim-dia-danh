@@ -1,0 +1,272 @@
+[
+ {
+  "severity": "WARN",
+  "code": "SHOT_NOT_FILLED",
+  "at": "P13",
+  "text": "Chưa có footage: Khung cửa đá, MEDIUM"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P03 (34286756)",
+  "text": "Thiết kế cần MEDIUM, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "NOT_DESIGNED",
+  "at": "X04 (34286712)",
+  "text": "Cảnh này không có trong thiết kế"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P05 (34395947)",
+  "text": "Thiết kế cần WIDE, footage là MEDIUM"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P06 (34395599)",
+  "text": "Thiết kế cần CLOSE, footage là WIDE"
+ },
+ {
+  "severity": "ERROR",
+  "code": "WATERMARK",
+  "at": "P07 (pb-stairs)",
+  "text": "Có logo hoặc chữ chèn"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P08 (39794401)",
+  "text": "Thiết kế cần WIDE, footage là MEDIUM"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P12 (34286730)",
+  "text": "Thiết kế cần CLOSE, footage là MEDIUM"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P15 (34285846)",
+  "text": "Thiết kế cần CLOSE, footage là WIDE"
+ },
+ {
+  "severity": "ERROR",
+  "code": "WATERMARK",
+  "at": "P18 (pb-station)",
+  "text": "Có logo hoặc chữ chèn"
+ },
+ {
+  "severity": "ERROR",
+  "code": "WATERMARK",
+  "at": "P19 (pb-hall)",
+  "text": "Có logo hoặc chữ chèn"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P19 (pb-hall)",
+  "text": "Thiết kế cần CLOSE, footage là WIDE"
+ },
+ {
+  "severity": "ERROR",
+  "code": "WATERMARK",
+  "at": "P20 (pb-train)",
+  "text": "Có logo hoặc chữ chèn"
+ },
+ {
+  "severity": "WARN",
+  "code": "NOT_DESIGNED",
+  "at": "X22 (27405023)",
+  "text": "Cảnh này không có trong thiết kế"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P22 (30292023)",
+  "text": "Thiết kế cần MEDIUM, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P23 (17161937)",
+  "text": "Thiết kế cần CLOSE, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P24 (17483919)",
+  "text": "Thiết kế cần MEDIUM, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P25 (34283214)",
+  "text": "Thiết kế cần WIDE, footage là MEDIUM"
+ },
+ {
+  "severity": "WARN",
+  "code": "NOT_DESIGNED",
+  "at": "X28 (27404903)",
+  "text": "Cảnh này không có trong thiết kế"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P29 (34396573)",
+  "text": "Thiết kế cần CLOSE, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P31 (34282855)",
+  "text": "Thiết kế cần CLOSE, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P34 (35550278)",
+  "text": "Thiết kế cần WIDE, footage là MEDIUM"
+ },
+ {
+  "severity": "ERROR",
+  "code": "WATERMARK",
+  "at": "P36 (pb-river)",
+  "text": "Có logo hoặc chữ chèn"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P36 (pb-river)",
+  "text": "Thiết kế cần MEDIUM, footage là WIDE"
+ },
+ {
+  "severity": "ERROR",
+  "code": "WATERMARK",
+  "at": "X39 (pb-fire)",
+  "text": "Có logo hoặc chữ chèn"
+ },
+ {
+  "severity": "WARN",
+  "code": "NOT_DESIGNED",
+  "at": "X39 (pb-fire)",
+  "text": "Cảnh này không có trong thiết kế"
+ },
+ {
+  "severity": "ERROR",
+  "code": "WATERMARK",
+  "at": "P37 (pb-hammer)",
+  "text": "Có logo hoặc chữ chèn"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P38 (34490938)",
+  "text": "Thiết kế cần CLOSE, footage là MEDIUM"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P40 (35585766)",
+  "text": "Thiết kế cần CLOSE, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P41 (19909834)",
+  "text": "Thiết kế cần MEDIUM, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "NOT_DESIGNED",
+  "at": "X45 (34282866)",
+  "text": "Cảnh này không có trong thiết kế"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P42 (34396518)",
+  "text": "Thiết kế cần TIMELAPSE, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P43 (34282863)",
+  "text": "Thiết kế cần CLOSE, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "TYPE_DIFFERS",
+  "at": "P44 (31391850)",
+  "text": "Thiết kế cần MEDIUM, footage là WIDE"
+ },
+ {
+  "severity": "WARN",
+  "code": "THREE_SAME_DISTANCE",
+  "at": "P03 (34286756)",
+  "text": "Ba cảnh liền cùng cỡ và độ cao: P01 (34285858), P02 (27404951), P03 (34286756)"
+ },
+ {
+  "severity": "WARN",
+  "code": "TIME_BACK",
+  "at": "P26 (27404949)",
+  "text": "Lùi giờ từ SUNSET về DAY"
+ },
+ {
+  "severity": "ERROR",
+  "code": "SAME_SUBJECT_SAME_ANGLE",
+  "at": "P30 (39512511)",
+  "text": "Cùng chủ thể, cùng góc, cùng hành động với P29 (34396573)"
+ },
+ {
+  "severity": "ERROR",
+  "code": "THREE_SAME",
+  "at": "P30 (39512511)",
+  "text": "Ba cảnh liền cùng chủ thể, cùng độ cao và hướng: P28 (39403568), P29 (34396573), P30 (39512511)"
+ },
+ {
+  "severity": "WARN",
+  "code": "TIME_BACK",
+  "at": "P32 (34490942)",
+  "text": "Lùi giờ từ SUNSET về DAY"
+ },
+ {
+  "severity": "WARN",
+  "code": "TIME_BACK",
+  "at": "P37 (pb-hammer)",
+  "text": "Lùi giờ từ NIGHT về DAY"
+ },
+ {
+  "severity": "WARN",
+  "code": "TIME_BACK",
+  "at": "P39 (34490940)",
+  "text": "Lùi giờ từ NIGHT về SUNSET"
+ },
+ {
+  "severity": "WARN",
+  "code": "THREE_SAME_DISTANCE",
+  "at": "P42 (34396518)",
+  "text": "Ba cảnh liền cùng cỡ và độ cao: P41 (19909834), X45 (34282866), P42 (34396518)"
+ },
+ {
+  "severity": "WARN",
+  "code": "THREE_SAME_DISTANCE",
+  "at": "P43 (34282863)",
+  "text": "Ba cảnh liền cùng cỡ và độ cao: X45 (34282866), P42 (34396518), P43 (34282863)"
+ },
+ {
+  "severity": "WARN",
+  "code": "TOO_MUCH_AERIAL",
+  "at": "cả phim",
+  "text": "Cảnh từ trên cao chiếm 57%, mốc tham khảo 45%"
+ },
+ {
+  "severity": "WARN",
+  "code": "TOO_FEW_CLOSE",
+  "at": "cả phim",
+  "text": "Cận cảnh chỉ 2%, mốc tham khảo 15%"
+ }
+]

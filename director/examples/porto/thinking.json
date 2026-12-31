@@ -1,0 +1,369 @@
+[
+ {
+  "line_id": "01",
+  "subject": "Porto và sông Douro",
+  "action": "sông chảy ra biển",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Cho người xem biết ngay mình đang ở đâu: một thành phố nằm giữa sông và biển.",
+  "must_see": [
+   "Thành phố hai bên sông",
+   "Sông mở ra phía biển"
+  ],
+  "avoid": [
+   "Cảnh phố chung chung"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "02",
+  "subject": "Sườn đồi phố cổ",
+  "action": "nhà xếp bậc xuống nước",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Cảm được độ dốc: thành phố như đang trượt xuống mép sông.",
+  "must_see": [
+   "Các lớp mái xếp bậc từ đỉnh đồi xuống bến"
+  ],
+  "avoid": [
+   "Khu phố bằng phẳng"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "03",
+  "subject": "Sông Douro",
+  "action": "thuyền đi lại",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Dòng sông là nguồn sống, vẫn đang làm việc chứ không chỉ để ngắm.",
+  "must_see": [
+   "Thuyền di chuyển trên sông, thành phố phía sau"
+  ],
+  "avoid": [
+   "Mặt sông trống"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "04",
+  "subject": "Mái ngói",
+  "action": "chồng lên nhau",
+  "location": "Phố cổ Porto",
+  "time_of_day": "DAY",
+  "meaning": "Nhìn từ trên, thành phố hiện ra như một tấm vải ngói đỏ, lộn xộn mà đẹp.",
+  "must_see": [
+   "Biển mái ngói nhìn từ trên",
+   "Cận những viên ngói"
+  ],
+  "avoid": [
+   "Mái nhà hiện đại"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "05",
+  "subject": "Ngõ và bậc thang",
+  "action": "người đi bộ lên xuống",
+  "location": "Phố cổ Porto",
+  "time_of_day": "DAY",
+  "meaning": "Từ trên cao rơi xuống mặt đất: chật, dốc, cũ, và phải đi bằng chân.",
+  "must_see": [
+   "Bậc thang có người đi",
+   "Ngõ hẹp nhìn sâu vào trong"
+  ],
+  "avoid": [
+   "Đại lộ rộng"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "06",
+  "subject": "Dãy nhà hẹp",
+  "action": "đứng sát vai nhau",
+  "location": "Ribeira",
+  "time_of_day": "DAY",
+  "meaning": "Nhà cao vì đất hẹp. Người xem phải thấy chúng chen nhau ra tới bến.",
+  "must_see": [
+   "Mặt tiền hẹp nhìn từ dưới lên",
+   "Cả dãy nhà chạm bến sông"
+  ],
+  "avoid": [
+   "Một ngôi nhà đứng riêng"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "07",
+  "subject": "Đá granite",
+  "action": "thành tường, bậc, khung cửa",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Chạm vào chất liệu của thành phố: nặng, xám, thô.",
+  "must_see": [
+   "Một công trình đá lớn",
+   "Bề mặt đá sát mắt",
+   "Khung cửa hoặc bậc đá"
+  ],
+  "avoid": [
+   "Tường sơn"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "08",
+  "subject": "Mảng màu trên nền đá",
+  "action": "nổi lên giữa màu xám",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Bước ngoặt: sau đá xám là niềm vui của màu sắc.",
+  "must_see": [
+   "Một mảng màu mạnh cạnh nền đá xám"
+  ],
+  "avoid": [
+   "Cảnh toàn màu xám"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "09",
+  "subject": "Gạch azulejo",
+  "action": "phủ kín mặt tiền và tường nhà thờ",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Từ một viên gạch nhỏ, nhân lên thành cả bức tường.",
+  "must_see": [
+   "Cận hoa văn một viên gạch",
+   "Mặt tiền nhà ốp gạch",
+   "Tường nhà thờ phủ gạch"
+  ],
+  "avoid": [
+   "Gạch ở Lisbon"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "10",
+  "subject": "Sảnh ga São Bento",
+  "action": "hành khách đi qua các bức tranh gạch",
+  "location": "Ga São Bento",
+  "time_of_day": "INDOOR",
+  "meaning": "Nghệ thuật lớn nằm giữa đời thường: người ta đi ngang qua để kịp tàu.",
+  "must_see": [
+   "Sảnh ga với tường gạch xanh trắng",
+   "Cận một cảnh vẽ trên gạch",
+   "Hành khách và con tàu"
+  ],
+  "avoid": [
+   "Nhà ga khác"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "13",
+  "subject": "Cầu Dom Luís I",
+  "action": "vượt sông một nhịp",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Sắt sau đá và gạch: một nét vẽ lớn nối hai bờ.",
+  "must_see": [
+   "Toàn bộ vòm cầu từ bờ này sang bờ kia"
+  ],
+  "avoid": [
+   "Cầu Arrábida, cầu Maria Pia"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "14",
+  "subject": "Cầu Dom Luís I",
+  "action": "khoe khung sắt",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Đây là một công trình kỹ thuật, nên cho thấy nó được ghép lại thế nào.",
+  "must_see": [
+   "Khung sắt nhìn từ dưới lên",
+   "Cận đinh tán và thanh giằng"
+  ],
+  "avoid": [
+   "Ảnh cũ thời xây cầu"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "15",
+  "subject": "Tầng trên cầu",
+  "action": "tàu và người cùng qua",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Cây cầu còn sống: người và tàu chung một lối, thuyền ở tít bên dưới.",
+  "must_see": [
+   "Tàu chạy cạnh người đi bộ",
+   "Nhìn từ mặt cầu xuống thuyền"
+  ],
+  "avoid": [
+   "Cầu vắng người"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "16",
+  "subject": "Bờ Vila Nova de Gaia",
+  "action": "nằm đối diện Porto",
+  "location": "Vila Nova de Gaia",
+  "time_of_day": "DAY",
+  "meaning": "Sang một nơi khác, một thành phố khác, và một câu chuyện khác.",
+  "must_see": [
+   "Bờ Gaia với mái dài của các hầm rượu"
+  ],
+  "avoid": [
+   "Bờ Porto mà gọi là Gaia"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "17",
+  "subject": "Đường đi của rượu",
+  "action": "nho xuôi dòng về thành phố",
+  "location": "Thung lũng Douro và Porto",
+  "time_of_day": "DAY",
+  "meaning": "Nối đồi nho xa với thành phố bằng dòng sông.",
+  "must_see": [
+   "Ruộng nho bậc thang trên sông",
+   "Thuyền rabelo trên sông",
+   "Thùng rượu trên thuyền"
+  ],
+  "avoid": [
+   "Đồi nho nước khác"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "18",
+  "subject": "Hầm rượu",
+  "action": "rượu nằm chờ trong thùng gỗ",
+  "location": "Vila Nova de Gaia",
+  "time_of_day": "INDOOR",
+  "meaning": "Thời gian chậm lại: mát, tối, yên.",
+  "must_see": [
+   "Hàng thùng gỗ trong hầm tối",
+   "Cận mặt gỗ thùng"
+  ],
+  "avoid": [
+   "Hầm rượu không rõ nơi"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "20",
+  "subject": "Người Porto",
+  "action": "uống cà phê, ngồi bến, đi tàu điện",
+  "location": "Porto",
+  "time_of_day": "DAY",
+  "meaning": "Trở về nhịp thường ngày, gần và ấm.",
+  "must_see": [
+   "Tách cà phê ở quảng trường",
+   "Bạn bè ngồi trên bến",
+   "Tàu điện cổ chạy tới"
+  ],
+  "avoid": [
+   "Người mẫu tạo dáng"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "21",
+  "subject": "Đêm São João",
+  "action": "pháo hoa trên sông",
+  "location": "Porto",
+  "time_of_day": "NIGHT",
+  "meaning": "Thành phố bừng lên một đêm mỗi năm.",
+  "must_see": [
+   "Pháo hoa trên mặt nước",
+   "Đám đông ngước nhìn"
+  ],
+  "avoid": [
+   "Lễ hội nước khác"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "22",
+  "subject": "Búa nhựa São João",
+  "action": "gõ nhẹ lên đầu nhau",
+  "location": "Porto",
+  "time_of_day": "NIGHT",
+  "meaning": "Nụ cười trước khi phim lắng xuống: người lạ thành bạn.",
+  "must_see": [
+   "Búa nhựa gõ lên đầu",
+   "Gương mặt cười trong đám đông"
+  ],
+  "avoid": [
+   "Cảnh xô xát"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "23",
+  "subject": "Cửa sông Douro",
+  "action": "sông tan vào biển",
+  "location": "Foz do Douro",
+  "time_of_day": "SUNSET",
+  "meaning": "Mọi thứ chậm lại và mở rộng ra.",
+  "must_see": [
+   "Sóng và hải đăng ở cửa sông",
+   "Nắng tắt dần trên nước"
+  ],
+  "avoid": [
+   "Bãi biển khác"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "24",
+  "subject": "Bến cũ",
+  "action": "còn đó khi trời tối dần",
+  "location": "Porto",
+  "time_of_day": "SUNSET",
+  "meaning": "Gợi quá khứ mà không cần hình cũ: vẫn bến ấy, nước ấy.",
+  "must_see": [
+   "Bến sông lúc chạng vạng"
+  ],
+  "avoid": [
+   "Tranh ảnh lịch sử"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "25",
+  "subject": "Thành phố lên đèn",
+  "action": "đèn bật dần",
+  "location": "Porto",
+  "time_of_day": "SUNSET",
+  "meaning": "Để cái tên có thời gian vang lên.",
+  "must_see": [
+   "Thành phố chuyển từ chiều sang đêm"
+  ],
+  "avoid": [
+   "Bản đồ, chữ"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "26",
+  "subject": "Bến cảng Porto",
+  "action": "đèn soi mặt nước",
+  "location": "Porto",
+  "time_of_day": "NIGHT",
+  "meaning": "Lời chào: từ một ánh đèn nhỏ lùi ra cả thành phố.",
+  "must_see": [
+   "Cận ánh đèn trên nước",
+   "Bến sông có đèn",
+   "Cả thành phố và cây cầu trong đêm"
+  ],
+  "avoid": [
+   "Cảnh ban ngày"
+  ],
+  "names_detail": true
+ }
+]

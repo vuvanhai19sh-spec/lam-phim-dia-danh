@@ -1,0 +1,1 @@
+export PYTHONIOENCODING=utf8;python _t/plan.py; python _t/col.py; python storyb.py >/dev/null; python mkfacts.py >/dev/null; python filmb.py prep | tail -1; python tune.py _t/tune.jpg $* | grep -vE "r(100|92) (\* )? *$"

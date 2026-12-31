@@ -1,0 +1,814 @@
+[
+ {
+  "line_id": "01",
+  "shows": 1,
+  "subject": "Thành phố và sông",
+  "action": "trải hai bờ",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "AERIAL",
+  "motion": "PUSH_IN",
+  "coverage": "CONTEXT",
+  "purpose": "ESTABLISH",
+  "why": "Hình lớn nhất trước: thấy cả thành phố và con sông.",
+  "shot_id": "P01",
+  "search_terms": [
+   "porto douro aerial"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "01",
+  "shows": 2,
+  "subject": "Cửa sông",
+  "action": "mở ra biển",
+  "shot_type": "WIDE",
+  "side": "LEFT",
+  "height": "AERIAL",
+  "motion": "TRACKING",
+  "coverage": "CONTEXT",
+  "purpose": "ESTABLISH",
+  "why": "Đúng chữ reaches the Atlantic: đổi hướng nhìn ra biển.",
+  "shot_id": "P02",
+  "search_terms": [
+   "douro river mouth atlantic drone",
+   "foz do douro aerial"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "02",
+  "shows": 1,
+  "subject": "Sườn đồi",
+  "action": "nhà xếp bậc",
+  "shot_type": "MEDIUM",
+  "side": "FRONT",
+  "height": "AERIAL",
+  "motion": "TILT",
+  "coverage": "SUBJECT",
+  "purpose": "SHOW_SUBJECT",
+  "why": "Máy hạ theo sườn đồi để mắt cũng trượt xuống nước.",
+  "shot_id": "P03",
+  "search_terms": [
+   "porto ribeira hillside drone"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "03",
+  "shows": 1,
+  "subject": "Thuyền trên sông",
+  "action": "rẽ nước",
+  "shot_type": "WIDE",
+  "side": "BACK",
+  "height": "AERIAL",
+  "motion": "TRACKING",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Bay theo thuyền: con sông đang làm việc.",
+  "shot_id": "P04",
+  "search_terms": [
+   "boat douro river drone follow"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "04",
+  "shows": 1,
+  "subject": "Mái ngói",
+  "action": "phủ kín khung",
+  "shot_type": "WIDE",
+  "side": "TOP",
+  "height": "AERIAL",
+  "motion": "TRACKING",
+  "coverage": "SUBJECT",
+  "purpose": "SHOW_SUBJECT",
+  "why": "Nhìn thẳng xuống mới thấy tấm vải ngói.",
+  "shot_id": "P05",
+  "search_terms": [
+   "porto rooftops top down"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "04",
+  "shows": 2,
+  "subject": "Viên ngói",
+  "action": "xếp gối lên nhau",
+  "shot_type": "CLOSE",
+  "side": "RIGHT",
+  "height": "ELEVATED",
+  "motion": "STATIC",
+  "coverage": "DETAIL",
+  "purpose": "PROVE_DETAIL",
+  "why": "Lời nhắc clay tiles, nên cho chạm vào ngói.",
+  "shot_id": "P06",
+  "search_terms": [
+   "clay roof tiles close up porto"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "05",
+  "shows": 1,
+  "subject": "Bậc thang",
+  "action": "người đi lên",
+  "shot_type": "MEDIUM",
+  "side": "BACK",
+  "height": "GROUND",
+  "motion": "TRACKING",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Đi sau lưng một người, rơi từ trên cao xuống mặt đất.",
+  "shot_id": "P07",
+  "search_terms": [
+   "porto stairs alley walking"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "05",
+  "shows": 2,
+  "subject": "Ngõ hẹp",
+  "action": "hút sâu vào trong",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "EYE",
+  "motion": "PUSH_IN",
+  "coverage": "CONTEXT",
+  "purpose": "ESTABLISH",
+  "why": "Cho thấy độ chật và độ sâu.",
+  "shot_id": "P08",
+  "search_terms": [
+   "narrow alley porto old town"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "06",
+  "shows": 1,
+  "subject": "Mặt tiền hẹp",
+  "action": "vươn lên",
+  "shot_type": "MEDIUM",
+  "side": "LOW",
+  "height": "GROUND",
+  "motion": "TILT",
+  "coverage": "SUBJECT",
+  "purpose": "SHOW_SUBJECT",
+  "why": "Nhìn từ dưới lên mới thấy cao và hẹp.",
+  "shot_id": "P09",
+  "search_terms": [
+   "porto facades low angle"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "06",
+  "shows": 2,
+  "subject": "Dãy nhà Ribeira",
+  "action": "chạm bến",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "ELEVATED",
+  "motion": "PULL_OUT",
+  "coverage": "CONTEXT",
+  "purpose": "SHOW_SUBJECT",
+  "why": "Lùi ra để cả dãy nhà chạm tới bến.",
+  "shot_id": "P10",
+  "search_terms": [
+   "ribeira houses waterfront"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "07",
+  "shows": 1,
+  "subject": "Nhà thờ chính tòa",
+  "action": "đứng vững",
+  "shot_type": "WIDE",
+  "side": "LOW",
+  "height": "GROUND",
+  "motion": "PUSH_IN",
+  "coverage": "SUBJECT",
+  "purpose": "SHOW_SUBJECT",
+  "why": "Khối đá lớn nhất của phố cổ.",
+  "shot_id": "P11",
+  "search_terms": [
+   "porto cathedral granite"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "07",
+  "shows": 2,
+  "subject": "Mặt đá granite",
+  "action": "ánh nắng lướt qua",
+  "shot_type": "CLOSE",
+  "side": "RIGHT",
+  "height": "EYE",
+  "motion": "PAN_RIGHT",
+  "coverage": "DETAIL",
+  "purpose": "PROVE_DETAIL",
+  "why": "Thấy được hạt đá.",
+  "shot_id": "P12",
+  "search_terms": [
+   "granite wall texture porto"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "07",
+  "shows": 3,
+  "subject": "Khung cửa đá",
+  "action": "có người bước qua",
+  "shot_type": "MEDIUM",
+  "side": "FRONT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Đá gắn với người dùng nó hằng ngày.",
+  "shot_id": "P13",
+  "search_terms": [
+   "stone doorway porto person"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "08",
+  "shows": 1,
+  "subject": "Bức tường màu",
+  "action": "nổi giữa đá xám",
+  "shot_type": "MEDIUM",
+  "side": "LEFT",
+  "height": "ELEVATED",
+  "motion": "STATIC",
+  "coverage": "SUBJECT",
+  "purpose": "TRANSITION",
+  "why": "Một mảng màu duy nhất để đổi tâm trạng.",
+  "shot_id": "P14",
+  "search_terms": [
+   "colorful house porto"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "09",
+  "shows": 1,
+  "subject": "Viên gạch azulejo",
+  "action": "lộ hoa văn",
+  "shot_type": "CLOSE",
+  "side": "FRONT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "DETAIL",
+  "purpose": "PROVE_DETAIL",
+  "why": "Bắt đầu từ một viên.",
+  "shot_id": "P15",
+  "search_terms": [
+   "azulejo tile close up porto"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "09",
+  "shows": 2,
+  "subject": "Mặt tiền ốp gạch",
+  "action": "chạy dọc phố",
+  "shot_type": "MEDIUM",
+  "side": "RIGHT",
+  "height": "EYE",
+  "motion": "PAN_LEFT",
+  "coverage": "SUBJECT",
+  "purpose": "SHOW_SUBJECT",
+  "why": "Một viên thành cả mặt nhà.",
+  "shot_id": "P16",
+  "search_terms": [
+   "tiled facade porto street"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "09",
+  "shows": 3,
+  "subject": "Tường nhà thờ gạch xanh",
+  "action": "phủ kín",
+  "shot_type": "WIDE",
+  "side": "LEFT",
+  "height": "GROUND",
+  "motion": "PULL_OUT",
+  "coverage": "CONTEXT",
+  "purpose": "PAYOFF",
+  "why": "Lùi ra: cả bức tường là tranh.",
+  "shot_id": "P17",
+  "search_terms": [
+   "igreja do carmo azulejo",
+   "capela das almas"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "10",
+  "shows": 1,
+  "subject": "Sảnh ga São Bento",
+  "action": "người qua lại",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "EYE",
+  "motion": "TILT",
+  "coverage": "CONTEXT",
+  "purpose": "ESTABLISH",
+  "why": "Mở ra không gian lớn trong nhà.",
+  "shot_id": "P18",
+  "search_terms": [
+   "sao bento station hall"
+  ],
+  "time_of_day": "INDOOR"
+ },
+ {
+  "line_id": "10",
+  "shows": 2,
+  "subject": "Tranh gạch trong ga",
+  "action": "kể một cảnh",
+  "shot_type": "CLOSE",
+  "side": "RIGHT",
+  "height": "EYE",
+  "motion": "PAN_RIGHT",
+  "coverage": "DETAIL",
+  "purpose": "PROVE_DETAIL",
+  "why": "Hai mươi nghìn viên, phải thấy được vài viên.",
+  "shot_id": "P19",
+  "search_terms": [
+   "sao bento azulejo detail"
+  ],
+  "time_of_day": "INDOOR"
+ },
+ {
+  "line_id": "10",
+  "shows": 3,
+  "subject": "Hành khách",
+  "action": "lên tàu",
+  "shot_type": "MEDIUM",
+  "side": "LEFT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Đời thường đi ngang qua nghệ thuật.",
+  "shot_id": "P20",
+  "search_terms": [
+   "sao bento platform train passengers"
+  ],
+  "time_of_day": "INDOOR"
+ },
+ {
+  "line_id": "13",
+  "shows": 1,
+  "subject": "Cầu Dom Luís",
+  "action": "vượt sông",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "AERIAL",
+  "motion": "ORBIT",
+  "coverage": "CONTEXT",
+  "purpose": "ESTABLISH",
+  "why": "Trọn một nhịp cầu trong khung.",
+  "shot_id": "P21",
+  "search_terms": [
+   "dom luis bridge drone"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "14",
+  "shows": 1,
+  "subject": "Khung sắt cầu",
+  "action": "đan chéo trên đầu",
+  "shot_type": "MEDIUM",
+  "side": "LOW",
+  "height": "GROUND",
+  "motion": "TRACKING",
+  "coverage": "SUBJECT",
+  "purpose": "SHOW_SUBJECT",
+  "why": "Đi dưới gầm cầu, sắt phủ kín đầu.",
+  "shot_id": "P22",
+  "search_terms": [
+   "under dom luis bridge boat"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "14",
+  "shows": 2,
+  "subject": "Đinh tán và thanh giằng",
+  "action": "ghép vào nhau",
+  "shot_type": "CLOSE",
+  "side": "RIGHT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "DETAIL",
+  "purpose": "PROVE_DETAIL",
+  "why": "Kỹ thuật nằm ở chỗ ghép.",
+  "shot_id": "P23",
+  "search_terms": [
+   "dom luis bridge iron rivets close"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "15",
+  "shows": 1,
+  "subject": "Tàu điện trên cầu",
+  "action": "chạy cạnh người đi bộ",
+  "shot_type": "MEDIUM",
+  "side": "FRONT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Đứng trên cầu, tàu tới gần.",
+  "shot_id": "P24",
+  "search_terms": [
+   "metro dom luis bridge pedestrians"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "15",
+  "shows": 2,
+  "subject": "Thuyền dưới cầu",
+  "action": "nhỏ xíu bên dưới",
+  "shot_type": "WIDE",
+  "side": "TOP",
+  "height": "ELEVATED",
+  "motion": "STATIC",
+  "coverage": "SUBJECT",
+  "purpose": "COMPARE",
+  "why": "Cho cảm giác độ cao.",
+  "shot_id": "P25",
+  "search_terms": [
+   "view down from dom luis bridge boat"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "16",
+  "shows": 1,
+  "subject": "Bờ Gaia",
+  "action": "hiện ra đối diện",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "AERIAL",
+  "motion": "PUSH_IN",
+  "coverage": "CONTEXT",
+  "purpose": "TRANSITION",
+  "why": "Bay sang bờ kia, thấy mái dài của các hầm.",
+  "shot_id": "P26",
+  "search_terms": [
+   "vila nova de gaia lodges aerial"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "17",
+  "shows": 1,
+  "subject": "Ruộng nho bậc thang",
+  "action": "ôm lấy sông",
+  "shot_type": "WIDE",
+  "side": "RIGHT",
+  "height": "ELEVATED",
+  "motion": "PAN_RIGHT",
+  "coverage": "CONTEXT",
+  "purpose": "ESTABLISH",
+  "why": "Nơi rượu bắt đầu.",
+  "shot_id": "P27",
+  "search_terms": [
+   "douro valley vineyard terraces"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "17",
+  "shows": 2,
+  "subject": "Thuyền rabelo",
+  "action": "xuôi dòng",
+  "shot_type": "MEDIUM",
+  "side": "LEFT",
+  "height": "EYE",
+  "motion": "TRACKING",
+  "coverage": "SUBJECT",
+  "purpose": "SHOW_ACTION",
+  "why": "Con đường của rượu là dòng sông.",
+  "shot_id": "P28",
+  "search_terms": [
+   "rabelo boat douro"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "17",
+  "shows": 3,
+  "subject": "Thùng rượu trên thuyền",
+  "action": "nằm cạnh nhau",
+  "shot_type": "CLOSE",
+  "side": "TOP",
+  "height": "EYE",
+  "motion": "PUSH_IN",
+  "coverage": "DETAIL",
+  "purpose": "PROVE_DETAIL",
+  "why": "Thứ con thuyền sinh ra để chở.",
+  "shot_id": "P29",
+  "search_terms": [
+   "rabelo wine barrels close"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "18",
+  "shows": 1,
+  "subject": "Hầm rượu",
+  "action": "hàng thùng chìm vào bóng tối",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "EYE",
+  "motion": "PUSH_IN",
+  "coverage": "CONTEXT",
+  "purpose": "EMOTION",
+  "why": "Bước vào chỗ mát và yên.",
+  "shot_id": "P30",
+  "search_terms": [
+   "port wine cellar gaia barrels"
+  ],
+  "time_of_day": "INDOOR"
+ },
+ {
+  "line_id": "18",
+  "shows": 2,
+  "subject": "Mặt gỗ thùng",
+  "action": "sẫm màu theo năm",
+  "shot_type": "CLOSE",
+  "side": "LEFT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "DETAIL",
+  "purpose": "PROVE_DETAIL",
+  "why": "Thời gian thấy được trên gỗ.",
+  "shot_id": "P31",
+  "search_terms": [
+   "port barrel wood close up"
+  ],
+  "time_of_day": "INDOOR"
+ },
+ {
+  "line_id": "20",
+  "shows": 1,
+  "subject": "Tách cà phê",
+  "action": "bốc khói trên bàn",
+  "shot_type": "CLOSE",
+  "side": "RIGHT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "DETAIL",
+  "purpose": "EMOTION",
+  "why": "Trở về với một vật nhỏ, ấm.",
+  "shot_id": "P32",
+  "search_terms": [
+   "coffee porto square"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "20",
+  "shows": 2,
+  "subject": "Bạn bè trên bến",
+  "action": "ngồi nói chuyện",
+  "shot_type": "MEDIUM",
+  "side": "BACK",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Ngồi sau lưng họ, nhìn cùng một hướng.",
+  "shot_id": "P33",
+  "search_terms": [
+   "friends sitting ribeira quay"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "20",
+  "shows": 3,
+  "subject": "Tàu điện cổ",
+  "action": "chạy tới",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "GROUND",
+  "motion": "STATIC",
+  "coverage": "SUBJECT",
+  "purpose": "SHOW_SUBJECT",
+  "why": "Tàu tiến vào khung, đi về phía biển.",
+  "shot_id": "P34",
+  "search_terms": [
+   "porto vintage tram"
+  ],
+  "time_of_day": "DAY"
+ },
+ {
+  "line_id": "21",
+  "shows": 1,
+  "subject": "Pháo hoa",
+  "action": "nở trên mặt nước",
+  "shot_type": "WIDE",
+  "side": "FRONT",
+  "height": "ELEVATED",
+  "motion": "STATIC",
+  "coverage": "CONTEXT",
+  "purpose": "EMOTION",
+  "why": "Bừng sáng sau nhịp chậm.",
+  "shot_id": "P35",
+  "search_terms": [
+   "sao joao porto fireworks"
+  ],
+  "time_of_day": "NIGHT"
+ },
+ {
+  "line_id": "21",
+  "shows": 2,
+  "subject": "Đám đông",
+  "action": "ngước nhìn trời",
+  "shot_type": "MEDIUM",
+  "side": "LEFT",
+  "height": "EYE",
+  "motion": "PAN_LEFT",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Ánh sáng trên mặt người.",
+  "shot_id": "P36",
+  "search_terms": [
+   "sao joao porto crowd night"
+  ],
+  "time_of_day": "NIGHT"
+ },
+ {
+  "line_id": "22",
+  "shows": 1,
+  "subject": "Búa nhựa",
+  "action": "gõ lên đầu người lạ",
+  "shot_type": "MEDIUM",
+  "side": "RIGHT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Đúng hành động lời kể nói.",
+  "shot_id": "P37",
+  "search_terms": [
+   "sao joao plastic hammer"
+  ],
+  "time_of_day": "NIGHT"
+ },
+ {
+  "line_id": "22",
+  "shows": 2,
+  "subject": "Nụ cười",
+  "action": "bật ra",
+  "shot_type": "CLOSE",
+  "side": "FRONT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "DETAIL",
+  "purpose": "EMOTION",
+  "why": "Nhớ đêm hội bằng một gương mặt.",
+  "shot_id": "P38",
+  "search_terms": [
+   "sao joao porto smiling people"
+  ],
+  "time_of_day": "NIGHT"
+ },
+ {
+  "line_id": "23",
+  "shows": 1,
+  "subject": "Hải đăng và sóng",
+  "action": "sóng vỗ đá",
+  "shot_type": "WIDE",
+  "side": "LEFT",
+  "height": "GROUND",
+  "motion": "STATIC",
+  "coverage": "CONTEXT",
+  "purpose": "TRANSITION",
+  "why": "Ra tới biển, đổi hẳn âm thanh.",
+  "shot_id": "P39",
+  "search_terms": [
+   "felgueiras lighthouse porto sunset"
+  ],
+  "time_of_day": "SUNSET"
+ },
+ {
+  "line_id": "23",
+  "shows": 2,
+  "subject": "Mặt nước lúc nắng tắt",
+  "action": "đổi màu",
+  "shot_type": "CLOSE",
+  "side": "FRONT",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "DETAIL",
+  "purpose": "EMOTION",
+  "why": "Nhịp thở trước lời kết.",
+  "shot_id": "P40",
+  "search_terms": [
+   "douro water sunset close"
+  ],
+  "time_of_day": "SUNSET"
+ },
+ {
+  "line_id": "24",
+  "shows": 1,
+  "subject": "Bến sông",
+  "action": "tối dần",
+  "shot_type": "MEDIUM",
+  "side": "RIGHT",
+  "height": "ELEVATED",
+  "motion": "PAN_RIGHT",
+  "coverage": "SUBJECT",
+  "purpose": "EMOTION",
+  "why": "Vẫn bến ấy, không cần hình xưa.",
+  "shot_id": "P41",
+  "search_terms": [
+   "ribeira quay dusk"
+  ],
+  "time_of_day": "SUNSET"
+ },
+ {
+  "line_id": "25",
+  "shows": 1,
+  "subject": "Thành phố",
+  "action": "đèn bật lên",
+  "shot_type": "TIMELAPSE",
+  "side": "FRONT",
+  "height": "ELEVATED",
+  "motion": "STATIC",
+  "coverage": "CONTEXT",
+  "purpose": "SHOW_ACTION",
+  "why": "Thời gian trôi thấy được bằng mắt.",
+  "shot_id": "P42",
+  "search_terms": [
+   "porto timelapse day to night"
+  ],
+  "time_of_day": "SUNSET"
+ },
+ {
+  "line_id": "26",
+  "shows": 1,
+  "subject": "Ánh đèn trên nước",
+  "action": "lay động",
+  "shot_type": "CLOSE",
+  "side": "TOP",
+  "height": "EYE",
+  "motion": "STATIC",
+  "coverage": "DETAIL",
+  "purpose": "EMOTION",
+  "why": "Đúng chữ lights on the water.",
+  "shot_id": "P43",
+  "search_terms": [
+   "lights reflection douro night"
+  ],
+  "time_of_day": "NIGHT"
+ },
+ {
+  "line_id": "26",
+  "shows": 2,
+  "subject": "Bến Ribeira đêm",
+  "action": "có người dạo",
+  "shot_type": "MEDIUM",
+  "side": "LEFT",
+  "height": "EYE",
+  "motion": "TRACKING",
+  "coverage": "HUMAN_ACTION",
+  "purpose": "SHOW_ACTION",
+  "why": "Bến cảng vẫn sống.",
+  "shot_id": "P44",
+  "search_terms": [
+   "ribeira night people walking"
+  ],
+  "time_of_day": "NIGHT"
+ },
+ {
+  "line_id": "26",
+  "shows": 3,
+  "subject": "Cả thành phố đêm",
+  "action": "lùi xa dần",
+  "shot_type": "WIDE",
+  "side": "BACK",
+  "height": "AERIAL",
+  "motion": "PULL_OUT",
+  "coverage": "CONTEXT",
+  "purpose": "PAYOFF",
+  "why": "Từ ánh đèn nhỏ lùi ra cả thành phố. Giữ hình 5 giây.",
+  "shot_id": "P45",
+  "search_terms": [
+   "porto night drone dom luis"
+  ],
+  "time_of_day": "NIGHT"
+ }
+]

@@ -1,0 +1,18 @@
+{"ladder":"0 highest/widest ... 5 closest. The sequence normally descends, then restarts from a new height.",
+"types":[
+{"name":"Extreme Wide / Establishing","rung":0,"engine_angle":"aerial_wide","job":"where are we"},
+{"name":"Aerial Wide","rung":0,"engine_angle":"aerial_wide","job":"size of the place"},
+{"name":"Top-down","rung":0,"engine_angle":"top_down","job":"shape and pattern"},
+{"name":"Oblique Aerial","rung":1,"engine_angle":"oblique","job":"object in its surroundings"},
+{"name":"Aerial Tracking","rung":2,"engine_angle":"oblique or aerial_wide + forward/descending","job":"travel, coming down"},
+{"name":"Street-level Wide","rung":3,"engine_angle":"ground_level","job":"human scale"},
+{"name":"Street-level Tracking","rung":3,"engine_angle":"ground_level + pan/forward","job":"walk with us"},
+{"name":"Human Activity","rung":3,"engine_angle":"ground_level, subject people","job":"life today"},
+{"name":"Architecture Medium","rung":3,"engine_angle":"facade_medium","job":"what is it"},
+{"name":"Low Angle","rung":4,"engine_angle":"low_angle","job":"power, height"},
+{"name":"Architectural Close-up","rung":5,"engine_angle":"close_up","job":"proof, craft"},
+{"name":"Environmental Detail","rung":5,"engine_angle":"close_up","job":"texture, mood"},
+{"name":"Historical Comparison","rung":null,"engine_angle":"set by hand","job":"then and now, same view"}],
+"movement":["static","forward","backward","pan_left","pan_right","ascending_or_tilt_up","descending_or_tilt_down","rotate","unknown"],
+"known_limits":["Optical flow cannot separate descending from tilting down, or a true orbit from a pan. A person confirms these.","CLIP angle labels are guesses; shots marked needs_review must be looked at."],
+"shot_record":["source_id","shot_id","start_time","end_time","duration","resolution","camera_angle","camera_movement","visual_subject","location_match","visual_quality_score","duplicate_similarity","source_reference","usage_status"]}

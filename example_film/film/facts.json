@@ -1,0 +1,1164 @@
+{
+ "note": "Written after looking at every clip.",
+ "landmark": "bridge",
+ "route": [
+  "the tower view",
+  "the Old Town end",
+  "the bronze plate",
+  "the lamps by day",
+  "the river side",
+  "the lamps at dusk",
+  "the lamps at night",
+  "a few streets away",
+  "the crowd",
+  "the empty bridge",
+  "the last look"
+ ],
+ "shots": {
+  "4": {
+   "zone": "the tower view",
+   "light": "none",
+   "set": "the bridge from end to end",
+   "side": "top",
+   "height": "elevated",
+   "whole": false
+  },
+  "5": {
+   "zone": "the tower view",
+   "light": "none",
+   "set": "the bridge from end to end",
+   "side": "left",
+   "height": "eye",
+   "whole": false
+  },
+  "6": {
+   "zone": "the tower view",
+   "light": "none",
+   "set": "the bridge from end to end",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "7": {
+   "zone": "the Old Town end",
+   "light": "none",
+   "set": "the way in",
+   "side": "back",
+   "height": "eye",
+   "whole": false
+  },
+  "8": {
+   "zone": "the Old Town end",
+   "light": "none",
+   "set": "the way in",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "9": {
+   "zone": "the Old Town end",
+   "light": "none",
+   "set": "the way in",
+   "side": "left",
+   "height": "eye",
+   "whole": false
+  },
+  "10": {
+   "zone": "the Old Town end",
+   "light": "none",
+   "set": "the way in",
+   "side": "right",
+   "height": "eye",
+   "whole": false
+  },
+  "11": {
+   "zone": "the bronze plate",
+   "light": "none",
+   "set": "the statue of Saint John of Nepomuk",
+   "side": "back",
+   "height": "eye",
+   "whole": false
+  },
+  "12": {
+   "zone": "the bronze plate",
+   "light": "none",
+   "set": "the statue of Saint John of Nepomuk",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "13": {
+   "zone": "the bronze plate",
+   "light": "none",
+   "set": "the statue of Saint John of Nepomuk",
+   "side": "left",
+   "height": "eye",
+   "whole": false
+  },
+  "14": {
+   "zone": "the lamps by day",
+   "light": "none",
+   "set": "the lamps",
+   "side": "right",
+   "height": "eye",
+   "whole": false
+  },
+  "15": {
+   "zone": "the lamps by day",
+   "light": "none",
+   "set": "the lamps",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "16": {
+   "zone": "the lamps by day",
+   "light": "none",
+   "set": "the lamps",
+   "side": "left",
+   "height": "eye",
+   "whole": false
+  },
+  "17": {
+   "zone": "the lamps by day",
+   "light": "none",
+   "set": "the lamps",
+   "side": "low",
+   "height": "ground",
+   "whole": false
+  },
+  "18": {
+   "zone": "the river side",
+   "light": "none",
+   "set": "around the lamps",
+   "side": "right",
+   "height": "ground",
+   "whole": false
+  },
+  "19": {
+   "zone": "the river side",
+   "light": "none",
+   "set": "around the lamps",
+   "side": "left",
+   "height": "ground",
+   "whole": false
+  },
+  "20": {
+   "zone": "the river side",
+   "light": "none",
+   "set": "around the lamps",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "21": {
+   "zone": "the lamps at dusk",
+   "light": "dusk",
+   "set": "the light goes",
+   "side": "left",
+   "height": "ground",
+   "whole": false
+  },
+  "22": {
+   "zone": "the lamps at dusk",
+   "light": "dusk",
+   "set": "the light goes",
+   "side": "right",
+   "height": "eye",
+   "whole": false
+  },
+  "23": {
+   "zone": "the lamps at night",
+   "light": "night",
+   "set": "the lit lamps",
+   "side": "top",
+   "height": "ground",
+   "whole": false
+  },
+  "24": {
+   "zone": "the lamps at night",
+   "light": "night",
+   "set": "the lit lamps",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "25": {
+   "zone": "the lamps at night",
+   "light": "night",
+   "set": "the lit lamps",
+   "side": "low",
+   "height": "ground",
+   "whole": false
+  },
+  "26": {
+   "zone": "the lamps at night",
+   "light": "night",
+   "set": "the lit lamps",
+   "side": "right",
+   "height": "eye",
+   "whole": false
+  },
+  "27": {
+   "zone": "a few streets away",
+   "light": "night",
+   "set": "the lamplighter at work",
+   "side": "low",
+   "height": "ground",
+   "whole": false
+  },
+  "28": {
+   "zone": "a few streets away",
+   "light": "night",
+   "set": "the lamplighter at work",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "29": {
+   "zone": "a few streets away",
+   "light": "night",
+   "set": "the lamplighter at work",
+   "side": "right",
+   "height": "ground",
+   "whole": false
+  },
+  "30": {
+   "zone": "a few streets away",
+   "light": "night",
+   "set": "the lamplighter at work",
+   "side": "right",
+   "height": "elevated",
+   "whole": false
+  },
+  "31": {
+   "zone": "a few streets away",
+   "light": "night",
+   "set": "the lamplighter at work",
+   "side": "back",
+   "height": "eye",
+   "whole": false
+  },
+  "32": {
+   "zone": "a few streets away",
+   "light": "night",
+   "set": "the lamplighter at work",
+   "side": "left",
+   "height": "eye",
+   "whole": false
+  },
+  "33": {
+   "zone": "the crowd",
+   "light": "night",
+   "set": "the crowd on the bridge",
+   "side": "back",
+   "height": "eye",
+   "whole": false
+  },
+  "34": {
+   "zone": "the crowd",
+   "light": "night",
+   "set": "the crowd on the bridge",
+   "side": "left",
+   "height": "eye",
+   "whole": false
+  },
+  "35": {
+   "zone": "the crowd",
+   "light": "night",
+   "set": "the crowd on the bridge",
+   "side": "right",
+   "height": "eye",
+   "whole": false
+  },
+  "36": {
+   "zone": "the crowd",
+   "light": "night",
+   "set": "the crowd on the bridge",
+   "side": "top",
+   "height": "ground",
+   "whole": false
+  },
+  "37": {
+   "zone": "the crowd",
+   "light": "night",
+   "set": "the crowd on the bridge",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "38": {
+   "zone": "the empty bridge",
+   "light": "night",
+   "set": "winter on the bridge",
+   "side": "front",
+   "height": "eye",
+   "whole": false
+  },
+  "39": {
+   "zone": "the empty bridge",
+   "light": "night",
+   "set": "winter on the bridge",
+   "side": "left",
+   "height": "ground",
+   "whole": false
+  },
+  "40": {
+   "zone": "the empty bridge",
+   "light": "night",
+   "set": "winter on the bridge",
+   "side": "right",
+   "height": "eye",
+   "whole": false
+  },
+  "41": {
+   "zone": "the empty bridge",
+   "light": "night",
+   "set": "winter on the bridge",
+   "side": "back",
+   "height": "eye",
+   "whole": false
+  },
+  "42": {
+   "zone": "the last look",
+   "light": "night",
+   "set": "the answer",
+   "side": "low",
+   "height": "ground",
+   "whole": false
+  },
+  "43": {
+   "zone": "the last look",
+   "light": "night",
+   "set": "the answer",
+   "side": "back",
+   "height": "eye",
+   "whole": false
+  },
+  "44": {
+   "zone": "the last look",
+   "light": "night",
+   "set": "the answer",
+   "side": "left",
+   "height": "ground",
+   "whole": true
+  }
+ },
+ "opening": 3,
+ "need": {
+  "*": [
+   "bridge"
+  ],
+  "11": [
+   "bridge",
+   "city"
+  ],
+  "12": [
+   "bridge",
+   "city"
+  ],
+  "13": [
+   "bridge",
+   "city"
+  ]
+ },
+ "elsewhere": {
+  "words": "a few streets away",
+  "lines": [
+   "11",
+   "12",
+   "13"
+  ]
+ },
+ "limits": {},
+ "scenes": {},
+ "rest": {},
+ "must": {
+  "01": [
+   "bridge"
+  ],
+  "02": [
+   "people"
+  ],
+  "03": [
+   "bridge"
+  ],
+  "04": [
+   "view from the tower",
+   "arches",
+   "crowd"
+  ],
+  "05": [
+   "tower",
+   "musicians",
+   "artists",
+   "statues"
+  ],
+  "06": [
+   "line",
+   "bronze plate",
+   "gold",
+   "hand"
+  ],
+  "07": [
+   "lamps",
+   "glass"
+  ],
+  "08": [
+   "glass"
+  ],
+  "09": [
+   "castle"
+  ],
+  "10": [
+   "lit lamp"
+  ],
+  "11": [
+   "lamplighter",
+   "cape",
+   "cap",
+   "pole"
+  ],
+  "12": [
+   "light comes up",
+   "snow",
+   "lamplighter"
+  ],
+  "13": [
+   "crowd",
+   "lamplighter"
+  ],
+  "14": [
+   "snow",
+   "room"
+  ],
+  "15": [
+   "lit lamp",
+   "phone"
+  ],
+  "16": [
+   "crowd",
+   "bridge"
+  ]
+ },
+ "clips": {
+  "a0": {
+   "place": "bridge",
+   "time": "day",
+   "view": "air, whole bridge from the Old Town side, castle on the hill, water tower on the right",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "river",
+    "arches",
+    "castle",
+    "city"
+   ],
+   "inside": false,
+   "origin": 0,
+   "logo": {
+    "name": "SkySquid",
+    "boxes": [
+     [
+      0.42,
+      0,
+      0.58,
+      0.07
+     ],
+     [
+      0.934,
+      0.885,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  "35998794b": {
+   "place": "bridge",
+   "time": "day",
+   "view": "air, near, crowded roadway leads to the bridge tower",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "people",
+    "tower",
+    "river"
+   ],
+   "inside": false
+  },
+  "a1": {
+   "place": "bridge",
+   "time": "day",
+   "view": "air, whole bridge from the Lesser Town side, slanted, roofs of the Old Town behind",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "river",
+    "arches",
+    "tower",
+    "city"
+   ],
+   "inside": false,
+   "origin": 0,
+   "logo": {
+    "name": "SkySquid",
+    "boxes": [
+     [
+      0.42,
+      0,
+      0.58,
+      0.07
+     ],
+     [
+      0.934,
+      0.885,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  "17629889": {
+   "place": "bridge",
+   "time": "day",
+   "view": "from the top of the Old Town tower, bridge full of people, a boat, castle hill",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "view from the tower",
+    "people",
+    "river"
+   ],
+   "inside": false
+  },
+  "40895525": {
+   "place": "bridge",
+   "time": "day",
+   "view": "from a boat, stone arches and the tower",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "arches",
+    "tower",
+    "river"
+   ],
+   "inside": false
+  },
+  "au6": {
+   "place": "bridge",
+   "time": "day",
+   "view": "near, visitors walk side by side, both walls of the bridge in the picture, statues",
+   "proof": "landmark: Prague Castle and St Vitus Cathedral on the hill above the river, statues of the Charles Bridge on both sides",
+   "shows": [
+    "bridge",
+    "people",
+    "crowd",
+    "statues"
+   ],
+   "inside": false,
+   "origin": 400
+  },
+  "d18": {
+   "place": "bridge",
+   "time": "day",
+   "view": "group of visitors gathers below the arch of the Old Town tower",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "tower",
+    "arch",
+    "people"
+   ],
+   "inside": false,
+   "origin": 325
+  },
+  "mus": {
+   "place": "bridge",
+   "time": "day",
+   "view": "band with horns and a guitar by the wall of the bridge",
+   "proof": "landmark: stone wall of the Charles Bridge above the Vltava, band of the bridge; title names the bridge",
+   "shows": [
+    "bridge",
+    "musicians"
+   ],
+   "inside": false,
+   "origin": 0
+  },
+  "xa2": {
+   "place": "bridge",
+   "time": "day",
+   "view": "close, rack of pictures of an artist, visitors pass",
+   "proof": "landmark: Prague Castle and St Vitus Cathedral on the hill above the river, statues of the Charles Bridge on both sides",
+   "shows": [
+    "bridge",
+    "artists",
+    "pictures",
+    "people"
+   ],
+   "inside": false,
+   "origin": 612
+  },
+  "40966998": {
+   "place": "bridge",
+   "time": "day",
+   "view": "statues on both walls, visitors, tower behind",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "statues",
+    "people"
+   ],
+   "inside": false
+  },
+  "au": {
+   "place": "bridge",
+   "time": "day",
+   "view": "group of people waits below the statue",
+   "proof": "landmark: bronze statue of St John of Nepomuk on the Charles Bridge, castle behind",
+   "shows": [
+    "bridge",
+    "statue",
+    "line",
+    "people"
+   ],
+   "inside": false,
+   "origin": 400
+  },
+  "34914812": {
+   "place": "bridge",
+   "time": "day",
+   "view": "stone base with two bronze plates, visitors pass",
+   "proof": "landmark: base of the statue of St John of Nepomuk with its two reliefs, Charles Bridge",
+   "shows": [
+    "bridge",
+    "bronze plate",
+    "people"
+   ],
+   "inside": false
+  },
+  "tou": {
+   "place": "bridge",
+   "time": "day",
+   "view": "close, a woman lays her hand on the plate, the touched spot shines",
+   "proof": "landmark: base of the statue of St John of Nepomuk; label of the clip names it",
+   "shows": [
+    "bridge",
+    "bronze plate",
+    "hand",
+    "gold",
+    "people"
+   ],
+   "inside": false,
+   "origin": 850
+  },
+  "la4": {
+   "place": "bridge",
+   "time": "day",
+   "view": "a tall lamp on the wall above the heads of the visitors, wooded hill behind",
+   "proof": "landmark: Prague Castle and St Vitus Cathedral on the hill above the river, statues of the Charles Bridge on both sides",
+   "shows": [
+    "bridge",
+    "lamps",
+    "people"
+   ],
+   "inside": false,
+   "origin": 400
+  },
+  "4192592": {
+   "place": "bridge",
+   "time": "day",
+   "view": "lamps and statues on both sides of the cobbles, few people",
+   "proof": "landmark: Prague Castle and St Vitus Cathedral on the hill above the river, statues of the Charles Bridge on both sides",
+   "shows": [
+    "bridge",
+    "lamps",
+    "statues"
+   ],
+   "inside": false
+  },
+  "lx": {
+   "place": "bridge",
+   "time": "day",
+   "view": "a tall lamp on the wall above the river, visitors, castle",
+   "proof": "landmark: Prague Castle and St Vitus Cathedral on the hill above the river, statues of the Charles Bridge on both sides",
+   "shows": [
+    "bridge",
+    "lamps",
+    "river",
+    "castle",
+    "people"
+   ],
+   "inside": false,
+   "origin": 850
+  },
+  "pb83421": {
+   "place": "bridge",
+   "time": "day",
+   "view": "close, the glass of a lamp against a grey sky, burners inside, spires of the castle behind",
+   "proof": "landmark: gas lamp of the Charles Bridge, towers of St Vitus Cathedral behind; tag of the clip names the bridge",
+   "shows": [
+    "bridge",
+    "lamps",
+    "glass"
+   ],
+   "inside": false
+  },
+  "34918624": {
+   "place": "bridge",
+   "time": "day",
+   "view": "close, a lamp on an iron arm at the stone wall of the bridge gate",
+   "proof": "landmark: gate of the bridge tower in the Lesser Town, street name on the wall",
+   "shows": [
+    "bridge",
+    "lamps",
+    "glass",
+    "wall"
+   ],
+   "inside": false
+  },
+  "5680014": {
+   "place": "bridge",
+   "time": "day",
+   "view": "water birds on the river before the arches of the bridge",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "arches",
+    "river",
+    "birds"
+   ],
+   "inside": false
+  },
+  "39368454": {
+   "place": "bridge",
+   "time": "day",
+   "view": "towers at the end of the bridge and a lamp on the wall",
+   "proof": "landmark: two towers at the Lesser Town end of the Charles Bridge",
+   "shows": [
+    "bridge",
+    "tower",
+    "lamps"
+   ],
+   "inside": false
+  },
+  "pb92414": {
+   "place": "bridge",
+   "time": "dusk",
+   "view": "dark outline of the bridge and its tower before the last light",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "river",
+    "tower"
+   ],
+   "inside": false
+  },
+  "41326793": {
+   "place": "bridge",
+   "time": "dusk",
+   "view": "a lamp burns under a grey evening sky, castle, heads of visitors",
+   "proof": "landmark: Prague Castle and St Vitus Cathedral on the hill above the river, statues of the Charles Bridge on both sides",
+   "shows": [
+    "bridge",
+    "lamps",
+    "lit lamp",
+    "castle"
+   ],
+   "inside": false
+  },
+  "41549697": {
+   "place": "bridge",
+   "time": "night",
+   "view": "lit castle on the hill, bridge below it, river",
+   "proof": "landmark: Prague Castle above the Vltava, arches of the Charles Bridge below",
+   "shows": [
+    "bridge",
+    "castle",
+    "river"
+   ],
+   "inside": false
+  },
+  "e36": {
+   "place": "bridge",
+   "time": "night",
+   "view": "lit lamps on both sides of the almost empty roadway, lit towers at the end",
+   "proof": "landmark: Charles Bridge in Prague by night, statues on the walls, lamps between them, castle or the Lesser Town towers ahead; title of the clip says so",
+   "shows": [
+    "bridge",
+    "lamps",
+    "lit lamp",
+    "tower"
+   ],
+   "inside": false,
+   "origin": 1150
+  },
+  "pg0": {
+   "place": "bridge",
+   "time": "night",
+   "view": "close, looking up at a lit lamp before the bridge tower",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls; film of the City of Prague",
+   "shows": [
+    "bridge",
+    "lamps",
+    "lit lamp",
+    "glass",
+    "tower"
+   ],
+   "inside": false,
+   "origin": 300
+  },
+  "ev4": {
+   "place": "bridge",
+   "time": "night",
+   "view": "lamp above the wall, people below",
+   "proof": "landmark: Charles Bridge in Prague by night, statues on the walls, lamps between them, castle or the Lesser Town towers ahead; title of the clip says so",
+   "shows": [
+    "bridge",
+    "lamps",
+    "lit lamp",
+    "people"
+   ],
+   "inside": false,
+   "origin": 1150
+  },
+  "st": {
+   "place": "city",
+   "time": "night",
+   "view": "lamp at old steps between two walls, snow, statue",
+   "proof": "source: Bohemia Street View, winter walk through Prague; title and labels of the clip name the place",
+   "shows": [
+    "lamps",
+    "lit lamp",
+    "street",
+    "snow"
+   ],
+   "inside": false,
+   "origin": 1226,
+   "logo": {
+    "name": "Bohemia Street View",
+    "boxes": [
+     [
+      0.84,
+      0.92,
+      1,
+      0.98
+     ],
+     [
+      0,
+      0.92,
+      0.07,
+      0.98
+     ]
+    ]
+   }
+  },
+  "pgf": {
+   "place": "city",
+   "time": "night",
+   "view": "the lamplighter in cape and cap walks towards us with his pole, wet street",
+   "proof": "source: film of the City of Prague (Hlavni mesto Praha) about the lamplighter, filmed in the streets of the Old Town; the city shows him under his real name",
+   "shows": [
+    "lamplighter",
+    "cape",
+    "cap",
+    "pole",
+    "street"
+   ],
+   "inside": false,
+   "origin": 300
+  },
+  "sst": {
+   "place": "city",
+   "time": "night",
+   "view": "close, lit lamp on an iron bracket at a house",
+   "proof": "source: Bohemia Street View, winter walk through Prague; title and labels of the clip name the place",
+   "shows": [
+    "lamps",
+    "lit lamp",
+    "glass",
+    "street"
+   ],
+   "inside": false,
+   "origin": 1226,
+   "logo": {
+    "name": "Bohemia Street View",
+    "boxes": [
+     [
+      0.84,
+      0.92,
+      1,
+      0.98
+     ],
+     [
+      0,
+      0.92,
+      0.07,
+      0.98
+     ]
+    ]
+   }
+  },
+  "pgl": {
+   "place": "city",
+   "time": "night",
+   "view": "close, dark lamp behind glass begins to burn",
+   "proof": "source: film of the City of Prague (Hlavni mesto Praha) about the lamplighter, filmed in the streets of the Old Town; the city shows him under his real name",
+   "shows": [
+    "lamps",
+    "gas flame",
+    "light comes up"
+   ],
+   "inside": false,
+   "origin": 300
+  },
+  "su1": {
+   "place": "city",
+   "time": "night",
+   "view": "lamp beside a path in the snow",
+   "proof": "source: Bohemia Street View, winter walk through Prague; title and labels of the clip name the place",
+   "shows": [
+    "lamps",
+    "lit lamp",
+    "snow",
+    "street"
+   ],
+   "inside": false,
+   "origin": 60,
+   "logo": {
+    "name": "Bohemia Street View",
+    "boxes": [
+     [
+      0.84,
+      0.92,
+      1,
+      0.98
+     ],
+     [
+      0,
+      0.92,
+      0.07,
+      0.98
+     ]
+    ]
+   }
+  },
+  "pgb": {
+   "place": "city",
+   "time": "night",
+   "view": "the lamplighter walks down a street with the pole on his shoulder",
+   "proof": "source: film of the City of Prague (Hlavni mesto Praha) about the lamplighter, filmed in the streets of the Old Town; the city shows him under his real name",
+   "shows": [
+    "lamplighter",
+    "cape",
+    "pole",
+    "street"
+   ],
+   "inside": false,
+   "origin": 300
+  },
+  "e14": {
+   "place": "bridge",
+   "time": "night",
+   "view": "visitors fill the roadway below a lamp and two statues",
+   "proof": "landmark: Charles Bridge in Prague by night, statues on the walls, lamps between them, castle or the Lesser Town towers ahead; title of the clip says so",
+   "shows": [
+    "bridge",
+    "people",
+    "crowd",
+    "lamps"
+   ],
+   "inside": false,
+   "origin": 1150
+  },
+  "pg4": {
+   "place": "city",
+   "time": "night",
+   "view": "a man watches the lamplighter at a tall lamp",
+   "proof": "source: film of the City of Prague (Hlavni mesto Praha) about the lamplighter, filmed in the streets of the Old Town; the city shows him under his real name",
+   "shows": [
+    "lamplighter",
+    "people",
+    "lamps",
+    "watching"
+   ],
+   "inside": false,
+   "origin": 300
+  },
+  "e39": {
+   "place": "bridge",
+   "time": "night",
+   "view": "backs of a crowd that moves to the gate of the Lesser Town towers",
+   "proof": "landmark: two lit towers at the Lesser Town end of the Charles Bridge, statue on the wall",
+   "shows": [
+    "bridge",
+    "people",
+    "crowd",
+    "tower"
+   ],
+   "inside": false,
+   "origin": 1150
+  },
+  "ni5": {
+   "place": "bridge",
+   "time": "night",
+   "view": "near, lit arches of the narrow bridge above the water",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "arches",
+    "river"
+   ],
+   "inside": false,
+   "origin": 580
+  },
+  "ev1": {
+   "place": "bridge",
+   "time": "night",
+   "view": "a man walks towards a lit lamp, no lamplighter",
+   "proof": "landmark: Charles Bridge in Prague by night, statues on the walls, lamps between them, castle or the Lesser Town towers ahead; title of the clip says so",
+   "shows": [
+    "bridge",
+    "lamps",
+    "lit lamp",
+    "people"
+   ],
+   "inside": false,
+   "origin": 1150
+  },
+  "sn3": {
+   "place": "bridge",
+   "time": "night",
+   "view": "snow on the roadway, a few people far away, two rows of lit lamps",
+   "proof": "source: Bohemia Street View, winter walk through Prague; title and labels of the clip name the place; label Karluv most",
+   "shows": [
+    "bridge",
+    "snow",
+    "empty",
+    "lamps",
+    "room"
+   ],
+   "inside": false,
+   "origin": 2380,
+   "logo": {
+    "name": "Bohemia Street View",
+    "boxes": [
+     [
+      0.84,
+      0.92,
+      1,
+      0.98
+     ],
+     [
+      0,
+      0.92,
+      0.07,
+      0.98
+     ]
+    ]
+   }
+  },
+  "ni4": {
+   "place": "bridge",
+   "time": "night",
+   "view": "narrow bridge with its lit arches from far across the water",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "arches",
+    "lamps",
+    "lit lamp",
+    "river"
+   ],
+   "inside": false,
+   "origin": 580
+  },
+  "sn6": {
+   "place": "bridge",
+   "time": "night",
+   "view": "two lit lamps above the snow, nobody on the roadway, gate of the Lesser Town ahead",
+   "proof": "source: Bohemia Street View, winter walk through Prague; title and labels of the clip name the place; label Karluv most",
+   "shows": [
+    "bridge",
+    "lamps",
+    "lit lamp",
+    "snow",
+    "empty"
+   ],
+   "inside": false,
+   "origin": 2380,
+   "logo": {
+    "name": "Bohemia Street View",
+    "boxes": [
+     [
+      0.84,
+      0.92,
+      1,
+      0.98
+     ],
+     [
+      0,
+      0.92,
+      0.07,
+      0.98
+     ]
+    ]
+   }
+  },
+  "e26": {
+   "place": "bridge",
+   "time": "night",
+   "view": "close, a phone films the crowd on the bridge",
+   "proof": "landmark: Charles Bridge in Prague by night, statues on the walls, lamps between them, castle or the Lesser Town towers ahead; title of the clip says so",
+   "shows": [
+    "bridge",
+    "phone",
+    "people",
+    "crowd"
+   ],
+   "inside": false,
+   "origin": 1150
+  },
+  "41549694": {
+   "place": "bridge",
+   "time": "night",
+   "view": "close, lit lamp, bridge tower behind",
+   "proof": "landmark: street that leads to the Lesser Town tower of the Charles Bridge",
+   "shows": [
+    "bridge",
+    "lamps",
+    "lit lamp",
+    "tower"
+   ],
+   "inside": false
+  },
+  "e30": {
+   "place": "bridge",
+   "time": "night",
+   "view": "crowd before the arch of the Old Town tower",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "people",
+    "crowd",
+    "tower"
+   ],
+   "inside": false,
+   "origin": 1150
+  },
+  "n11": {
+   "place": "bridge",
+   "time": "night",
+   "view": "whole bridge with its lit arches and their light on the river",
+   "proof": "landmark: Charles Bridge in Prague, Gothic bridge tower at the Old Town end, stone arches, rows of statues on the walls",
+   "shows": [
+    "bridge",
+    "arches",
+    "river",
+    "lights"
+   ],
+   "inside": false,
+   "origin": 580
+  }
+ }
+}

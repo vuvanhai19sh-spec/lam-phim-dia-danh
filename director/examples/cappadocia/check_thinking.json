@@ -1,0 +1,74 @@
+[
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "05",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "06",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "07",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "08",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "10",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "11",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "13",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "14",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "19",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "20",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "23",
+  "text": "Chưa xác định: location"
+ },
+ {
+  "severity": "WARN",
+  "code": "UNKNOWN_FACT",
+  "at": "24",
+  "text": "Chưa xác định: location"
+ }
+]

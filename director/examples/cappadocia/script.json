@@ -1,0 +1,156 @@
+{
+ "project_id": "cappadocia",
+ "title": "Cappadocia",
+ "lines": [
+  {
+   "line_id": "01",
+   "text": "This is Cappadocia, on the high plateau of central Turkey.",
+   "translation": "Đây là Cappadocia, trên cao nguyên miền trung Thổ Nhĩ Kỳ.",
+   "part": "Mở đầu"
+  },
+  {
+   "line_id": "02",
+   "text": "Here, stone is the landscape, and for centuries, it has also been home.",
+   "translation": "Ở đây, đá là cảnh quan, và qua nhiều thế kỷ, đá cũng là nhà.",
+   "part": "Mở đầu"
+  },
+  {
+   "line_id": "03",
+   "text": "Follow the path in, and look closely.",
+   "translation": "Hãy theo lối mòn đi vào, và nhìn thật kỹ.",
+   "part": "Mở đầu"
+  },
+  {
+   "line_id": "04",
+   "text": "The land began as volcanic ash, which hardened, over time, into soft rock.",
+   "translation": "Vùng đất này bắt đầu từ tro núi lửa, theo thời gian cứng lại thành một loại đá mềm.",
+   "part": "Vùng đất"
+  },
+  {
+   "line_id": "05",
+   "text": "Water and wind cut it open, leaving pale valleys and smooth, folded slopes.",
+   "translation": "Nước và gió cắt nó ra, để lại những thung lũng nhạt màu và các sườn đá uốn nếp.",
+   "part": "Vùng đất"
+  },
+  {
+   "line_id": "06",
+   "text": "In some valleys, the rock stands in towers, known as fairy chimneys.",
+   "translation": "Ở vài thung lũng, đá đứng thành cột, gọi là ống khói tiên.",
+   "part": "Cột đá"
+  },
+  {
+   "line_id": "07",
+   "text": "Many still carry a cap of harder stone, which shelters the softer rock below.",
+   "translation": "Nhiều cột vẫn đội một tảng đá cứng, che cho phần đá mềm bên dưới.",
+   "part": "Cột đá"
+  },
+  {
+   "line_id": "08",
+   "text": "Stand beneath one, and its size becomes clear.",
+   "translation": "Đứng dưới chân một cột, ta mới thấy nó lớn thế nào.",
+   "part": "Cột đá"
+  },
+  {
+   "line_id": "09",
+   "text": "The rock was soft enough to carve, so people made their homes inside it.",
+   "translation": "Đá đủ mềm để đục, nên con người làm nhà ngay bên trong.",
+   "part": "Nhà trong đá"
+  },
+  {
+   "line_id": "10",
+   "text": "Doorways open straight from the cliff, with rooms behind them.",
+   "translation": "Cửa mở thẳng ra từ vách đá, phía sau là những căn phòng.",
+   "part": "Nhà trong đá"
+  },
+  {
+   "line_id": "11",
+   "text": "Whole hillsides were hollowed out, one floor above another.",
+   "translation": "Cả sườn đồi được khoét rỗng, tầng này trên tầng kia.",
+   "part": "Nhà trong đá"
+  },
+  {
+   "line_id": "12",
+   "text": "At Uçhisar, a single great rock became a castle.",
+   "translation": "Ở Uçhisar, một khối đá lớn trở thành pháo đài.",
+   "part": "Nhà trong đá"
+  },
+  {
+   "line_id": "13",
+   "text": "Below the cliffs, stone houses gather into towns.",
+   "translation": "Dưới chân vách đá, những ngôi nhà đá tụ lại thành thị trấn.",
+   "part": "Thị trấn"
+  },
+  {
+   "line_id": "14",
+   "text": "Streets and rooftops wind between the old rock towers.",
+   "translation": "Đường phố và mái nhà len giữa những cột đá cũ.",
+   "part": "Thị trấn"
+  },
+  {
+   "line_id": "15",
+   "text": "People meet in the open air, among the rocks.",
+   "translation": "Người ta gặp nhau ngoài trời, giữa những khối đá.",
+   "part": "Đời sống"
+  },
+  {
+   "line_id": "16",
+   "text": "Small plots are planted on the pale, dry ground.",
+   "translation": "Những mảnh đất nhỏ được trồng trọt trên nền đất khô, nhạt màu.",
+   "part": "Đời sống"
+  },
+  {
+   "line_id": "17",
+   "text": "And horses are part of the scenery, carrying riders out along the valley trails.",
+   "translation": "Ngựa cũng là một phần của khung cảnh, đưa người cưỡi đi dọc các lối mòn trong thung lũng.",
+   "part": "Đời sống"
+  },
+  {
+   "line_id": "18",
+   "text": "In the Ihlara Valley, the land turns green.",
+   "translation": "Ở thung lũng Ihlara, đất chuyển màu xanh.",
+   "part": "Ihlara"
+  },
+  {
+   "line_id": "19",
+   "text": "People carved churches into the rock too, and covered the walls with paintings.",
+   "translation": "Người ta cũng khoét nhà thờ vào đá, và vẽ tranh phủ các bức tường.",
+   "part": "Nhà thờ"
+  },
+  {
+   "line_id": "20",
+   "text": "Centuries later, their colors are still strong.",
+   "translation": "Nhiều thế kỷ sau, màu của chúng vẫn còn đậm.",
+   "part": "Nhà thờ"
+  },
+  {
+   "line_id": "21",
+   "text": "Many visitors come simply to walk, and to sit with the view.",
+   "translation": "Nhiều du khách đến chỉ để đi bộ, và ngồi ngắm cảnh.",
+   "part": "Khách"
+  },
+  {
+   "line_id": "22",
+   "text": "Some see it from above, drifting over the valleys by balloon.",
+   "translation": "Có người ngắm từ trên cao, bay qua thung lũng bằng khí cầu.",
+   "part": "Khách"
+  },
+  {
+   "line_id": "23",
+   "text": "Late in the day, low sun brings out the gold in the stone.",
+   "translation": "Cuối ngày, nắng thấp làm hiện lên màu vàng trong đá.",
+   "part": "Kết"
+  },
+  {
+   "line_id": "24",
+   "text": "Then the light goes, and the valleys fall quiet.",
+   "translation": "Rồi ánh sáng tắt, và các thung lũng lặng đi.",
+   "part": "Kết"
+  },
+  {
+   "line_id": "25",
+   "text": "In the towns, lamps come on among the rocks, where people have lived for so long.",
+   "translation": "Trong thị trấn, đèn sáng lên giữa những khối đá, nơi con người đã sống từ rất lâu.",
+   "part": "Kết"
+  }
+ ]
+}

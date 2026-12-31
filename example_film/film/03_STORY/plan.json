@@ -1,0 +1,2255 @@
+{
+ "total": 215.6,
+ "title": {
+  "name": "Charles Bridge",
+  "country": "Czech Republic",
+  "t0": 0.0,
+  "t1": 14.7
+ },
+ "lines": [
+  {
+   "id": "01",
+   "text": "This is the Charles Bridge, in Prague, in the Czech Republic.",
+   "t0": 0.346,
+   "t1": 4.309
+  },
+  {
+   "id": "02",
+   "text": "Each December, a man lit its lamps by hand. Not in 2026.",
+   "t0": 5.463,
+   "t1": 10.541
+  },
+  {
+   "id": "03",
+   "text": "Why would a city send its lamplighter home?",
+   "t0": 11.695,
+   "t1": 14.5
+  },
+  {
+   "id": "04",
+   "text": "From the top of the tower, it looks like there's plenty of room. Sixteen arches, a tower at each end, about seventeen hundred feet of stone. But it's only about thirty feet wide. Hold on to that number.",
+   "t0": 15.682,
+   "t1": 30.818
+  },
+  {
+   "id": "05",
+   "text": "Most people come in from the Old Town, under that same tower. Then everybody slows down. There are musicians, there are artists, and there are thirty statues and groups of statues, all looking at you.",
+   "t0": 32.0,
+   "t1": 45.494
+  },
+  {
+   "id": "06",
+   "text": "About halfway across, there's usually a line. People are waiting to touch a bronze plate under Saint John of Nepomuk. The metal is dark, except where the hands go. There, it shines like gold. They say it brings you luck.",
+   "t0": 47.568,
+   "t1": 64.156
+  },
+  {
+   "id": "07",
+   "text": "But look up, at the thing nobody's lining up for. There are thirty-seven lamps on this bridge, and every one of them burns gas. The city says no other bridge in the world is lit this way.",
+   "t0": 66.229,
+   "t1": 78.926
+  },
+  {
+   "id": "08",
+   "text": "Each lamp has six little flames behind the glass. Spiders get in. So do mayflies. The lamplighter says that once, it was a swan, and the fire department had to come and get it out.",
+   "t0": 81.0,
+   "t1": 93.856
+  },
+  {
+   "id": "09",
+   "text": "Gas isn't left over from the old days. It came back. Prague's last gas lamps went electric in 1985. Then, in 2009, the bridge was being repaired, and somebody had to choose the new lights. They judged them from up at the castle. Gas won.",
+   "t0": 94.71,
+   "t1": 113.877
+  },
+  {
+   "id": "10",
+   "text": "Most of the year, nobody has to light them. A control room sends a signal, and they come on by themselves. But this bridge has something other streets don't. You can switch it to manual.",
+   "t0": 114.73,
+   "t1": 127.646
+  },
+  {
+   "id": "11",
+   "text": "And that's his job. Here he is a few streets away, in full uniform. Red cape, black cap, and a bamboo pole more than seven feet long.",
+   "t0": 128.5,
+   "t1": 138.427
+  },
+  {
+   "id": "12",
+   "text": "He reaches up, catches a small loop, and gives it a short pull. The gas opens, and the light comes up. In bad weather, he waits a minute and tries again. Then he walks on to the next one.",
+   "t0": 139.7,
+   "t1": 152.958
+  },
+  {
+   "id": "13",
+   "text": "It was only meant to show people a forgotten job. Then the guidebooks found him. People followed him from lamp to lamp, filming. And that bridge is only about thirty feet wide. One city councilman said the crowd had stood still for as long as forty minutes.",
+   "t0": 156.12,
+   "t1": 174.384
+  },
+  {
+   "id": "14",
+   "text": "So in November 2026, the city moved him. No lamplighter before Christmas. He'd start on January ninth instead, in the cold, when there's room to walk.",
+   "t0": 175.1,
+   "t1": 186.407
+  },
+  {
+   "id": "15",
+   "text": "Here's the funny part. The lamps never needed him. They come on every night, man or no man. We're the ones who wanted to see somebody do it.",
+   "t0": 187.9,
+   "t1": 198.046
+  },
+  {
+   "id": "16",
+   "text": "So why would a city send its lamplighter home? He had too many fans, and only about thirty feet of bridge to fit them on.",
+   "t0": 200.5,
+   "t1": 208.997
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "scene": 1,
+   "shot": "S01",
+   "line": "01",
+   "clip": "S01",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\sky.mp4",
+   "group": "cả cây cầu",
+   "drone": true,
+   "file": "a0",
+   "source_in": 261.9897,
+   "speed": 0.9,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.04,
+    0.1,
+    0.88
+   ],
+   "bytes": 360850269,
+   "source_fps": 30.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 0.0,
+   "t1": 4.9,
+   "grade": {
+    "wb": [
+     1.0,
+     0.985,
+     1.02
+    ],
+    "lo": 4.2,
+    "hi": 85.0,
+    "gamma": 0.905,
+    "contrast": 0.05,
+    "mix": 0.8,
+    "sat": 0.86,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 2,
+   "scene": 2,
+   "shot": "S02",
+   "line": "02",
+   "clip": "S02",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\35998794b.mp4",
+   "group": "đầu cầu và tháp",
+   "drone": true,
+   "file": "35998794b",
+   "source_in": 1,
+   "speed": 1,
+   "interp": 0,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0,
+    0.25,
+    1
+   ],
+   "bytes": 125991565,
+   "source_fps": 59.94,
+   "source_size": [
+    2160,
+    3840
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 4.9,
+   "t1": 9.8,
+   "grade": {
+    "wb": [
+     0.9829,
+     1.0051,
+     0.9997
+    ],
+    "lo": 8.4,
+    "hi": 92.7,
+    "gamma": 0.9217,
+    "contrast": 0.05,
+    "mix": 0.8,
+    "sat": 0.874,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 3,
+   "scene": 3,
+   "shot": "S03",
+   "line": "02",
+   "clip": "S03",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\sky.mp4",
+   "group": "cầu nhìn chéo",
+   "drone": true,
+   "file": "a1",
+   "source_in": 278.1896,
+   "speed": 0.6,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.04,
+    0.1,
+    0.88
+   ],
+   "bytes": 360850269,
+   "source_fps": 30.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [
+    "03"
+   ],
+   "t0": 9.8,
+   "t1": 14.7,
+   "grade": {
+    "wb": [
+     1.0378,
+     0.9867,
+     1.0204
+    ],
+    "lo": 4.41,
+    "hi": 83.7,
+    "gamma": 0.9305,
+    "contrast": 0.05,
+    "mix": 0.8,
+    "sat": 0.9511,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 4,
+   "scene": 4,
+   "shot": "S04",
+   "line": "04",
+   "clip": "S04",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\17629889.mp4",
+   "group": "nhìn từ đỉnh tháp",
+   "drone": false,
+   "file": "17629889",
+   "source_in": 4,
+   "speed": 0.8,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0,
+    0.3,
+    1
+   ],
+   "bytes": 39004568,
+   "source_fps": 60.0,
+   "source_size": [
+    2160,
+    3840
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 14.7,
+   "t1": 19.6,
+   "grade": {
+    "wb": [
+     0.9984,
+     1.0002,
+     1.0032
+    ],
+    "lo": 8.4,
+    "hi": 95.0,
+    "gamma": 1.0155,
+    "contrast": 0.05,
+    "mix": 0.8,
+    "sat": 1.0082,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 5,
+   "scene": 5,
+   "shot": "S05",
+   "line": "04",
+   "clip": "S05",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\40895525.mp4",
+   "group": "vòm cầu",
+   "drone": false,
+   "file": "40895525",
+   "source_in": 1,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": null,
+   "bytes": 15486147,
+   "source_fps": 25.0,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 19.6,
+   "t1": 24.5,
+   "grade": {
+    "wb": [
+     0.9801,
+     1.0106,
+     0.9539
+    ],
+    "lo": 8.4,
+    "hi": 87.9,
+    "gamma": 1.189,
+    "contrast": 0.05,
+    "mix": 0.8,
+    "sat": 0.9696,
+    "sky": 1.0,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 6,
+   "scene": 6,
+   "shot": "S06",
+   "line": "04",
+   "clip": "S06",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\aut_c.mp4",
+   "group": "đám đông",
+   "drone": false,
+   "file": "au6",
+   "source_in": 166.9,
+   "speed": 0.38,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0.05,
+    0.1,
+    0.8
+   ],
+   "bytes": 570960389,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 24.5,
+   "t1": 29.4,
+   "grade": {
+    "wb": [
+     1.02,
+     0.985,
+     1.02
+    ],
+    "lo": 0.14,
+    "hi": 95.6,
+    "gamma": 1.1111,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.0438,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 7,
+   "scene": 7,
+   "shot": "S07",
+   "line": "04",
+   "clip": "S07",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\dm.mp4",
+   "group": "cổng tháp",
+   "drone": false,
+   "file": "d18",
+   "source_in": 18,
+   "speed": 0.6,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": null,
+   "bytes": 948130249,
+   "source_fps": 30.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [
+    "05"
+   ],
+   "t0": 29.4,
+   "t1": 34.3,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.84,
+    "hi": 94.9,
+    "gamma": 1.2046,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.14,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 8,
+   "scene": 8,
+   "shot": "S08",
+   "line": "05",
+   "clip": "S08",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\mus.mp4",
+   "group": "nhạc công",
+   "drone": false,
+   "file": "mus",
+   "source_in": 105,
+   "speed": 1,
+   "interp": 0,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0.35,
+    0.3,
+    0.6
+   ],
+   "bytes": 55821225,
+   "source_fps": 29.97,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 34.3,
+   "t1": 39.2,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 2.1,
+    "hi": 92.8,
+    "gamma": 1.0695,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.14,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 9,
+   "scene": 9,
+   "shot": "S09",
+   "line": "05",
+   "clip": "S09",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\x_ar.mp4",
+   "group": "giá tranh",
+   "drone": false,
+   "file": "xa2",
+   "source_in": 10,
+   "speed": 0.35,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0,
+    0.05,
+    0.9
+   ],
+   "bytes": 126583115,
+   "source_fps": 60.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 39.2,
+   "t1": 44.1,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 4.06,
+    "hi": 98.7,
+    "gamma": 1.0554,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.0602,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 10,
+   "scene": 10,
+   "shot": "S10",
+   "line": "05",
+   "clip": "S10",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\40966998.mp4",
+   "group": "tượng",
+   "drone": false,
+   "file": "40966998",
+   "source_in": 2,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": null,
+   "bytes": 33146499,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [
+    "06"
+   ],
+   "t0": 44.1,
+   "t1": 49.0,
+   "grade": {
+    "wb": [
+     0.8997,
+     1.0227,
+     1.0706
+    ],
+    "lo": 8.19,
+    "hi": 94.8,
+    "gamma": 1.3,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.0082,
+    "sky": 1.0,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 11,
+   "scene": 11,
+   "shot": "S11",
+   "line": "06",
+   "clip": "S11",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\aut_c.mp4",
+   "group": "hàng người chờ",
+   "drone": false,
+   "file": "au",
+   "source_in": 279.2,
+   "speed": 0.6,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0.38,
+    0.07,
+    0.62
+   ],
+   "bytes": 570960389,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 49.0,
+   "t1": 53.9,
+   "grade": {
+    "wb": [
+     0.9829,
+     1.0007,
+     1.0434
+    ],
+    "lo": 8.4,
+    "hi": 99.5,
+    "gamma": 1.6,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 0.9973,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 12,
+   "scene": 12,
+   "shot": "S12",
+   "line": "06",
+   "clip": "S12",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\34914812.mp4",
+   "group": "bệ tượng",
+   "drone": false,
+   "file": "34914812",
+   "source_in": 5.5,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": null,
+   "bytes": 6814998,
+   "source_fps": 23.976,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 53.9,
+   "t1": 58.8,
+   "grade": {
+    "wb": [
+     0.93,
+     0.995,
+     1.1
+    ],
+    "lo": 4.62,
+    "hi": 82.0,
+    "gamma": 1.3,
+    "contrast": 0.05,
+    "mix": 0.8,
+    "sat": 0.85,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 13,
+   "scene": 13,
+   "shot": "S13",
+   "line": "06",
+   "clip": "S13",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\x_n2.mp4",
+   "group": "tay chạm tấm đồng",
+   "drone": false,
+   "file": "tou",
+   "source_in": 63.8948,
+   "speed": 0.5,
+   "interp": 0,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0,
+    0.05,
+    0.66
+   ],
+   "bytes": 371006781,
+   "source_fps": 60.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 58.8,
+   "t1": 63.7,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 8.4,
+    "hi": 100.0,
+    "gamma": 0.9882,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.0314,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 14,
+   "scene": 14,
+   "shot": "S14",
+   "line": "06",
+   "clip": "S14",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\aut_c.mp4",
+   "group": "đèn trên đầu khách",
+   "drone": false,
+   "file": "la4",
+   "source_in": 248.5,
+   "speed": 0.4,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0,
+    0,
+    0.58
+   ],
+   "bytes": 570960389,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [
+    "07"
+   ],
+   "t0": 63.7,
+   "t1": 68.6,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 8.4,
+    "hi": 93.3,
+    "gamma": 2.1,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 0.9947,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 15,
+   "scene": 15,
+   "shot": "S15",
+   "line": "07",
+   "clip": "S15",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\4192592.mp4",
+   "group": "hai hàng đèn",
+   "drone": false,
+   "file": "4192592",
+   "source_in": 40,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": null,
+   "bytes": 31838031,
+   "source_fps": 25.0,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 68.6,
+   "t1": 73.5,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 3.99,
+    "hi": 93.4,
+    "gamma": 1.3,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.14,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 16,
+   "scene": 16,
+   "shot": "S16",
+   "line": "07",
+   "clip": "S16",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\x_n2.mp4",
+   "group": "đèn trên thành cầu",
+   "drone": false,
+   "file": "lx",
+   "source_in": 8.195,
+   "speed": 0.4,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0,
+    0,
+    0.88
+   ],
+   "bytes": 371006781,
+   "source_fps": 60.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 73.5,
+   "t1": 78.4,
+   "grade": {
+    "wb": [
+     1.0,
+     0.985,
+     1.03
+    ],
+    "lo": 3.08,
+    "hi": 97.7,
+    "gamma": 1.3,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.14,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 17,
+   "scene": 17,
+   "shot": "S17",
+   "line": "07",
+   "clip": "S17",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\pb83421.mp4",
+   "group": "lồng kính",
+   "drone": false,
+   "file": "pb83421",
+   "source_in": 0,
+   "speed": 0.4,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0,
+    0,
+    0.5
+   ],
+   "bytes": 8296934,
+   "source_fps": 29.97,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [
+    "08"
+   ],
+   "t0": 78.4,
+   "t1": 83.3,
+   "grade": {
+    "wb": [
+     0.975,
+     1.005,
+     0.995
+    ],
+    "lo": 4.9,
+    "hi": 95.3,
+    "gamma": 1.3,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.14,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 72.0
+   }
+  },
+  {
+   "n": 18,
+   "scene": 18,
+   "shot": "S18",
+   "line": "08",
+   "clip": "S18",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\34918624.mp4",
+   "group": "đèn trên tường tháp",
+   "drone": false,
+   "file": "34918624",
+   "source_in": 4,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0,
+    0,
+    0.5
+   ],
+   "bytes": 9755732,
+   "source_fps": 23.976,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 83.3,
+   "t1": 88.2,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 8.4,
+    "hi": 100.0,
+    "gamma": 1.1788,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.14,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 92.0
+   }
+  },
+  {
+   "n": 19,
+   "scene": 19,
+   "shot": "S19",
+   "line": "08",
+   "clip": "S19",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\5680014.mp4",
+   "group": "vòm cầu và chim nước",
+   "drone": false,
+   "file": "5680014",
+   "source_in": 2,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0,
+    0.25,
+    0.75
+   ],
+   "bytes": 21681285,
+   "source_fps": 25.0,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 88.2,
+   "t1": 93.1,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 8.4,
+    "hi": 84.5,
+    "gamma": 0.9705,
+    "contrast": 0.05,
+    "mix": 0.8,
+    "sat": 1.14,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 20,
+   "scene": 20,
+   "shot": "S20",
+   "line": "08",
+   "clip": "S20",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\39368454.mp4",
+   "group": "tháp cuối cầu",
+   "drone": false,
+   "file": "39368454",
+   "source_in": 0.3,
+   "speed": 1,
+   "interp": 0,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0,
+    0.3,
+    1
+   ],
+   "bytes": 4972548,
+   "source_fps": 30.0,
+   "source_size": [
+    1080,
+    1920
+   ],
+   "frames": 147,
+   "also": [
+    "09"
+   ],
+   "t0": 93.1,
+   "t1": 98.0,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 6.09,
+    "hi": 91.0,
+    "gamma": 0.9042,
+    "contrast": 0.0,
+    "mix": 0.8,
+    "sat": 1.14,
+    "sky": 0.6,
+    "tame": 0.8,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 21,
+   "scene": 21,
+   "shot": "S21",
+   "line": "09",
+   "clip": "S21",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\pb92414.mp4",
+   "group": "bóng cây cầu",
+   "drone": false,
+   "file": "pb92414",
+   "source_in": 4,
+   "speed": 1,
+   "interp": 0,
+   "stab": null,
+   "push": 0,
+   "crop": null,
+   "bytes": 15420146,
+   "source_fps": 29.97,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 98.0,
+   "t1": 102.9,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 22,
+   "scene": 22,
+   "shot": "S22",
+   "line": "09",
+   "clip": "S22",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\41326793.mp4",
+   "group": "đèn lúc chạng vạng",
+   "drone": false,
+   "file": "41326793",
+   "source_in": 0.4,
+   "speed": 1,
+   "interp": 0,
+   "stab": null,
+   "push": 0,
+   "crop": null,
+   "bytes": 13606198,
+   "source_fps": 59.94,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 102.9,
+   "t1": 107.8,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.7,
+    "contrast": 0.0,
+    "mix": 1.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 23,
+   "scene": 23,
+   "shot": "S23",
+   "line": "09",
+   "clip": "S23",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\41549697.mp4",
+   "group": "lâu đài trên cao",
+   "drone": false,
+   "file": "41549697",
+   "source_in": 2,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": null,
+   "bytes": 38683641,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 107.8,
+   "t1": 112.7,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 0.7,
+    "contrast": 0.0,
+    "mix": 1.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 24,
+   "scene": 24,
+   "shot": "S24",
+   "line": "09",
+   "clip": "S24",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\eve_c.mp4",
+   "group": "hai hàng đèn sáng",
+   "drone": false,
+   "file": "e36",
+   "source_in": 362,
+   "speed": 1,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": null,
+   "bytes": 270435892,
+   "source_fps": 25.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [
+    "10"
+   ],
+   "t0": 112.7,
+   "t1": 117.6,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 25,
+   "scene": 25,
+   "shot": "S25",
+   "line": "10",
+   "clip": "S25",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\pg7.mp4",
+   "group": "lồng đèn sáng",
+   "drone": false,
+   "file": "pg0",
+   "source_in": 10.1,
+   "speed": 0.35,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.2,
+    0,
+    0.8
+   ],
+   "bytes": 27214291,
+   "source_fps": 25.0,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 117.6,
+   "t1": 122.5,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 26,
+   "scene": 26,
+   "shot": "S26",
+   "line": "10",
+   "clip": "S26",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\eve_c.mp4",
+   "group": "đèn bên thành cầu",
+   "drone": false,
+   "file": "ev4",
+   "source_in": 132.668,
+   "speed": 0.35,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": null,
+   "bytes": 270435892,
+   "source_fps": 25.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 122.5,
+   "t1": 127.4,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 27,
+   "scene": 27,
+   "shot": "S27",
+   "line": "10",
+   "clip": "S27",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\sst.mp4",
+   "group": "bậc thang và đèn phố",
+   "drone": false,
+   "file": "st",
+   "source_in": 0.3,
+   "speed": 0.3,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0.34,
+    0.14,
+    0.6
+   ],
+   "bytes": 128006682,
+   "source_fps": 30.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [
+    "11"
+   ],
+   "t0": 127.4,
+   "t1": 132.3,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 28,
+   "scene": 28,
+   "shot": "S28",
+   "line": "11",
+   "clip": "S28",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\pg7.mp4",
+   "group": "người thắp đèn đi tới",
+   "drone": false,
+   "file": "pgf",
+   "source_in": 36.6,
+   "speed": 0.38,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.12,
+    0.02,
+    0.8
+   ],
+   "bytes": 27214291,
+   "source_fps": 25.0,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 132.3,
+   "t1": 137.2,
+   "grade": {
+    "wb": [
+     0.92,
+     1.0,
+     1.13
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 1.0,
+    "sat": 0.72,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 29,
+   "scene": 29,
+   "shot": "S29",
+   "line": "11",
+   "clip": "S29",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\sst.mp4",
+   "group": "đèn trên giá sắt",
+   "drone": false,
+   "file": "sst",
+   "source_in": 33.6,
+   "speed": 0.6,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0.42,
+    0,
+    0.55
+   ],
+   "bytes": 128006682,
+   "source_fps": 30.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [
+    "12"
+   ],
+   "t0": 137.2,
+   "t1": 142.1,
+   "grade": {
+    "wb": [
+     1.05,
+     0.98,
+     0.92
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 1.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 30,
+   "scene": 30,
+   "shot": "S30",
+   "line": "12",
+   "clip": "S30",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\pg7.mp4",
+   "group": "đèn bật lên",
+   "drone": false,
+   "file": "pgl",
+   "source_in": 78.2,
+   "speed": 0.7,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0,
+    0,
+    0.75
+   ],
+   "bytes": 27214291,
+   "source_fps": 25.0,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 142.1,
+   "t1": 147.0,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 0.65,
+    "contrast": 0.0,
+    "mix": 1.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 31,
+   "scene": 31,
+   "shot": "S31",
+   "line": "12",
+   "clip": "S31",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\sup.mp4",
+   "group": "lối đi có tuyết",
+   "drone": false,
+   "file": "su1",
+   "source_in": 28.9899,
+   "speed": 0.32,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0.28,
+    0.05,
+    0.62
+   ],
+   "bytes": 122368655,
+   "source_fps": 30.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 147.0,
+   "t1": 151.9,
+   "grade": {
+    "wb": [
+     1.04,
+     0.97,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 1.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 32,
+   "scene": 32,
+   "shot": "S32",
+   "line": "12",
+   "clip": "S32",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\pg7.mp4",
+   "group": "người thắp đèn đi tiếp",
+   "drone": false,
+   "file": "pgb",
+   "source_in": 88.0,
+   "speed": 0.48,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.1,
+    0,
+    0.8
+   ],
+   "bytes": 27214291,
+   "source_fps": 25.0,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [
+    "13"
+   ],
+   "t0": 151.9,
+   "t1": 156.8,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 0.82,
+    "contrast": 0.0,
+    "mix": 1.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 33,
+   "scene": 33,
+   "shot": "S33",
+   "line": "13",
+   "clip": "S33",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\eve_c.mp4",
+   "group": "khách trên cầu",
+   "drone": false,
+   "file": "e14",
+   "source_in": 146,
+   "speed": 0.8,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0,
+    0.12,
+    0.8
+   ],
+   "bytes": 270435892,
+   "source_fps": 25.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 156.8,
+   "t1": 161.7,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 34,
+   "scene": 34,
+   "shot": "S34",
+   "line": "13",
+   "clip": "S34",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\pg7.mp4",
+   "group": "đứng xem người thắp đèn",
+   "drone": false,
+   "file": "pg4",
+   "source_in": 49.2,
+   "speed": 0.8,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.12,
+    0.02,
+    0.8
+   ],
+   "bytes": 27214291,
+   "source_fps": 25.0,
+   "source_size": [
+    1920,
+    1080
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 161.7,
+   "t1": 166.6,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 35,
+   "scene": 35,
+   "shot": "S35",
+   "line": "13",
+   "clip": "S35",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\eve_c.mp4",
+   "group": "dòng người chen",
+   "drone": false,
+   "file": "e39",
+   "source_in": 396,
+   "speed": 1,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0.05,
+    0.3,
+    0.68
+   ],
+   "bytes": 270435892,
+   "source_fps": 25.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 166.6,
+   "t1": 171.5,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 36,
+   "scene": 36,
+   "shot": "S36",
+   "line": "13",
+   "clip": "S36",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\nit.mp4",
+   "group": "vòm cầu và tháp",
+   "drone": false,
+   "file": "ni5",
+   "source_in": 54,
+   "speed": 1.05,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.44,
+    0.48,
+    0.52
+   ],
+   "bytes": 401078896,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [
+    "14"
+   ],
+   "t0": 171.5,
+   "t1": 176.4,
+   "grade": {
+    "wb": [
+     1.05,
+     1.0,
+     0.92
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 37,
+   "scene": 37,
+   "shot": "S37",
+   "line": "14",
+   "clip": "S37",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\eve_c.mp4",
+   "group": "đèn và người đi bộ",
+   "drone": false,
+   "file": "ev1",
+   "source_in": 57,
+   "speed": 0.9,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": null,
+   "bytes": 270435892,
+   "source_fps": 25.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 176.4,
+   "t1": 181.3,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 38,
+   "scene": 38,
+   "shot": "S38",
+   "line": "14",
+   "clip": "S38",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\snow.mp4",
+   "group": "cầu phủ tuyết",
+   "drone": false,
+   "file": "sn3",
+   "source_in": 196.9899,
+   "speed": 0.9,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0,
+    0,
+    0.9
+   ],
+   "bytes": 875157798,
+   "source_fps": 30.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 181.3,
+   "t1": 186.2,
+   "grade": {
+    "wb": [
+     1.04,
+     0.98,
+     0.98
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 39,
+   "scene": 39,
+   "shot": "S39",
+   "line": "14",
+   "clip": "S39",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\nit.mp4",
+   "group": "cầu nhìn từ xa",
+   "drone": false,
+   "file": "ni4",
+   "source_in": 14,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": null,
+   "bytes": 401078896,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [
+    "15"
+   ],
+   "t0": 186.2,
+   "t1": 191.1,
+   "grade": {
+    "wb": [
+     1.05,
+     1.0,
+     0.92
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 40,
+   "scene": 40,
+   "shot": "S40",
+   "line": "15",
+   "clip": "S40",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\snow.mp4",
+   "group": "đèn cuối cầu",
+   "drone": false,
+   "file": "sn6",
+   "source_in": 560.9897,
+   "speed": 1,
+   "interp": 0,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0.1,
+    0.1,
+    0.75
+   ],
+   "bytes": 875157798,
+   "source_fps": 30.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 191.1,
+   "t1": 196.0,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 41,
+   "scene": 41,
+   "shot": "S41",
+   "line": "15",
+   "clip": "S41",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\eve_c.mp4",
+   "group": "điện thoại giơ lên",
+   "drone": false,
+   "file": "e26",
+   "source_in": 267.1,
+   "speed": 0.36,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": [
+    0,
+    0.2,
+    0.75
+   ],
+   "bytes": 270435892,
+   "source_fps": 25.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [
+    "16"
+   ],
+   "t0": 196.0,
+   "t1": 200.9,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 42,
+   "scene": 42,
+   "shot": "S42",
+   "line": "16",
+   "clip": "S42",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\px\\41549694.mp4",
+   "group": "đèn trước tháp cầu",
+   "drone": false,
+   "file": "41549694",
+   "source_in": 3,
+   "speed": 1,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.26,
+    0,
+    0.44
+   ],
+   "bytes": 25345068,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 200.9,
+   "t1": 205.8,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 43,
+   "scene": 43,
+   "shot": "S43",
+   "line": "16",
+   "clip": "S43",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\eve_c.mp4",
+   "group": "đám đông trước tháp",
+   "drone": false,
+   "file": "e30",
+   "source_in": 30.6,
+   "speed": 0.8,
+   "interp": 1,
+   "stab": [
+    0.6,
+    1.05
+   ],
+   "push": 0,
+   "crop": null,
+   "bytes": 270435892,
+   "source_fps": 25.0,
+   "source_size": [
+    2560,
+    1440
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 205.8,
+   "t1": 210.7,
+   "grade": {
+    "wb": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  },
+  {
+   "n": 44,
+   "scene": 44,
+   "shot": "S44",
+   "line": "16",
+   "clip": "S44",
+   "src": "D:\\kenh moi - file lam viec\\projects\\charles_bridge\\02_FOOTAGE\\yt\\nit.mp4",
+   "group": "cả cây cầu ban đêm",
+   "drone": false,
+   "file": "n11",
+   "source_in": 112,
+   "speed": 1.05,
+   "interp": 1,
+   "stab": null,
+   "push": 0,
+   "crop": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "bytes": 401078896,
+   "source_fps": 25.0,
+   "source_size": [
+    3840,
+    2160
+   ],
+   "frames": 147,
+   "also": [],
+   "t0": 210.7,
+   "t1": 215.6,
+   "grade": {
+    "wb": [
+     1.07,
+     1.0,
+     0.87
+    ],
+    "lo": 0.0,
+    "hi": 100.0,
+    "gamma": 1.0,
+    "contrast": 0.0,
+    "mix": 0.0,
+    "sat": 1.0,
+    "sky": 0.0,
+    "tame": 1.0,
+    "clean": 0.0,
+    "roof": 100.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "method": "Each video opened on its own YouTube page; frames compared every 0.5 s by pixel and histogram difference (2026-12-22).",
+ "limits": "Dissolves and cuts under 0.5 s apart are missed, so true shot lengths are equal to or shorter than shown. 'scanned_s' is the part measured from the start. Sound was not measured.",
+ "videos": [
+  {
+   "channel": "World From Above TV",
+   "id": "-pUly6REybc",
+   "dur": 1196,
+   "scanned_s": 240,
+   "asl": 7.5,
+   "median": 5.5,
+   "p10": 2,
+   "p90": 13.5,
+   "luma": 90
+  },
+  {
+   "channel": "World From Above TV",
+   "id": "enSXkLj9iuo",
+   "dur": 1527,
+   "scanned_s": 240,
+   "asl": 5.58,
+   "median": 3.5,
+   "p10": 1.5,
+   "p90": 7,
+   "luma": 107
+  },
+  {
+   "channel": "World From Above TV",
+   "id": "4VMxPaI8l9Y",
+   "dur": 1289,
+   "scanned_s": 240,
+   "asl": 5.0,
+   "median": 4.5,
+   "p10": 3,
+   "p90": 7,
+   "luma": 91
+  },
+  {
+   "channel": "Xploring Places Films",
+   "id": "5RlmcvnL8sY",
+   "dur": 185,
+   "scanned_s": 184,
+   "asl": 4.39,
+   "median": 3.5,
+   "p10": 3,
+   "p90": 7,
+   "luma": 68
+  },
+  {
+   "channel": "Xploring Places Films",
+   "id": "YvLjRsxrMhk",
+   "dur": 199,
+   "scanned_s": 199,
+   "asl": 4.85,
+   "median": 3.5,
+   "p10": 3,
+   "p90": 7,
+   "luma": 68
+  },
+  {
+   "channel": "Xploring Places Films",
+   "id": "ahNklpgLeTY",
+   "dur": 506,
+   "scanned_s": 480,
+   "asl": 5.71,
+   "median": 4.5,
+   "p10": 2.5,
+   "p90": 7.5,
+   "luma": 88
+  },
+  {
+   "channel": "Street Gems",
+   "id": "YYtYb3Vb6jk",
+   "dur": 332,
+   "scanned_s": 300,
+   "asl": 6.67,
+   "median": 6,
+   "p10": 1.5,
+   "p90": 13,
+   "luma": 139
+  },
+  {
+   "channel": "Street Gems",
+   "id": "KHe5Ty3y3LE",
+   "dur": 380,
+   "scanned_s": 240,
+   "asl": 12.0,
+   "median": 7.5,
+   "p10": 5,
+   "p90": 26.5,
+   "luma": 151
+  },
+  {
+   "channel": "Street Gems",
+   "id": "URpmU5qJ2c4",
+   "dur": 383,
+   "scanned_s": 240,
+   "asl": 14.12,
+   "median": 11.5,
+   "p10": 1.5,
+   "p90": 23.5,
+   "luma": 143
+  },
+  {
+   "channel": "London Eyes",
+   "id": "Alo7yl8582M",
+   "dur": 492,
+   "scanned_s": 240,
+   "asl": 2.86,
+   "median": 2,
+   "p10": 1,
+   "p90": 4.5,
+   "luma": 145
+  },
+  {
+   "channel": "London Eyes",
+   "id": "sacute-BG_4",
+   "dur": 497,
+   "scanned_s": 240,
+   "asl": 3.58,
+   "median": 2.5,
+   "p10": 1.5,
+   "p90": 5,
+   "luma": 134
+  },
+  {
+   "channel": "London Eyes",
+   "id": "VawEsBDLcUY",
+   "dur": 516,
+   "scanned_s": 240,
+   "asl": 2.31,
+   "median": 2,
+   "p10": 1,
+   "p90": 4,
+   "luma": 133
+  },
+  {
+   "channel": "The Local Project",
+   "id": "wuXKc2Tqd4E",
+   "dur": 252,
+   "scanned_s": 252,
+   "asl": 3.93,
+   "median": 4,
+   "p10": 3,
+   "p90": 5,
+   "luma": 66
+  },
+  {
+   "channel": "The Local Project",
+   "id": "03caEzpwoGA",
+   "dur": 442,
+   "scanned_s": 240,
+   "asl": 3.64,
+   "median": 3.5,
+   "p10": 2.5,
+   "p90": 5.5,
+   "luma": 103
+  },
+  {
+   "channel": "The Local Project",
+   "id": "XrSQASqcybw",
+   "dur": 484,
+   "scanned_s": 224,
+   "asl": 3.29,
+   "median": 3,
+   "p10": 1.5,
+   "p90": 5.5,
+   "luma": 104
+  },
+  {
+   "channel": "Port City Heights",
+   "id": "s0gqhkksLW0",
+   "dur": 752,
+   "scanned_s": 208,
+   "asl": 9.43,
+   "median": 8,
+   "p10": 1.5,
+   "p90": 14.5,
+   "luma": 121
+  },
+  {
+   "channel": "Port City Heights",
+   "id": "fYDDigtchg4",
+   "dur": 236,
+   "scanned_s": 163,
+   "asl": 9.56,
+   "median": 8,
+   "p10": 2,
+   "p90": 20,
+   "luma": 102
+  },
+  {
+   "channel": "Port City Heights",
+   "id": "gqb8WpS9Njg",
+   "dur": 185,
+   "scanned_s": 138,
+   "asl": 13.8,
+   "median": 9,
+   "p10": 1,
+   "p90": 27,
+   "luma": 107
+  },
+  {
+   "channel": "Around The World 4K",
+   "id": "sqDo7QEbC_Q",
+   "dur": 235,
+   "scanned_s": 235,
+   "asl": 3.36,
+   "median": 3,
+   "p10": 2.5,
+   "p90": 5,
+   "luma": 104
+  },
+  {
+   "channel": "Around The World 4K",
+   "id": "f12IcpbNs_Q",
+   "dur": 359,
+   "scanned_s": 240,
+   "asl": 4.21,
+   "median": 4,
+   "p10": 2.5,
+   "p90": 6.5,
+   "luma": 114
+  },
+  {
+   "channel": "Kanishk Gupta",
+   "id": "cxlIUOMUrS4",
+   "dur": 375,
+   "scanned_s": 240,
+   "asl": 3.69,
+   "median": 3.5,
+   "p10": 1.5,
+   "p90": 6,
+   "luma": 106
+  }
+ ]
+}

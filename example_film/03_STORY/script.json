@@ -1,0 +1,517 @@
+{
+ "title": "The Lamplighter They Sent Home",
+ "status": "approved by the owner 2026-12-31",
+ "subject": {
+  "name": "Charles Bridge",
+  "kind": "bridge",
+  "town": "Prague"
+ },
+ "question": "Why would a city send its lamplighter home?",
+ "thread": "lamplighter",
+ "angles": [
+  {
+   "title": "The Lamplighter They Sent Home",
+   "text": "A man lights the last gas-lit bridge by hand; so many people come to see it that the city moves him to January.",
+   "marks": {
+    "appeal": 9,
+    "originality": 10,
+    "story": 9,
+    "information": 9,
+    "narration": 9,
+    "length": 8
+   },
+   "score": 90,
+   "chosen": true,
+   "why": "It is happening this winter, it can be seen lamp by lamp, and the narrow bridge itself is the reason."
+  },
+  {
+   "title": "The Golden Spot",
+   "text": "Everybody rubs one bronze plate; the older custom is at a small cross a few steps away.",
+   "marks": {
+    "appeal": 8,
+    "originality": 6,
+    "story": 7,
+    "information": 6,
+    "narration": 8,
+    "length": 7
+   },
+   "score": 70
+  },
+  {
+   "title": "Thirty Statues, Mostly Copies",
+   "text": "Most of the saints are copies; the originals stand elsewhere.",
+   "marks": {
+    "appeal": 6,
+    "originality": 6,
+    "story": 6,
+    "information": 6,
+    "narration": 7,
+    "length": 7
+   },
+   "score": 63
+  }
+ ],
+ "ends": {
+  "air": [
+   {
+    "url": "https://www.pexels.com/video/35998794/",
+    "at": "0-16",
+    "license": "Pexels License",
+    "seen": "drone along the whole bridge, people on it, Old Town behind"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3JqJ1ABN6KU",
+    "at": "276-296",
+    "license": "YouTube Creative Commons Attribution (label set by the uploader)",
+    "seen": "drone, bridge from the side, warm light"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3JqJ1ABN6KU",
+    "at": "242-271",
+    "license": "YouTube Creative Commons Attribution (label set by the uploader)",
+    "seen": "drone, bridge with the castle hill"
+   }
+  ],
+  "night": [
+   {
+    "url": "https://www.youtube.com/watch?v=qVayPGWpP30",
+    "at": "673-710",
+    "license": "YouTube Creative Commons Attribution (label set by the uploader)",
+    "seen": "whole lit bridge and reflection from the river bank"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7KjqHikTPQU",
+    "at": "318-321",
+    "license": "YouTube Creative Commons Attribution (label set by the uploader)",
+    "seen": "lit arches under the castle"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "01",
+   "part": "air",
+   "place": "bridge from the air",
+   "when": "now",
+   "text": "This is the Charles Bridge, in Prague, in the Czech Republic.",
+   "vi": "Đây là Cầu Charles, ở Praha, nước Cộng hòa Séc.",
+   "facts": [
+    {
+     "claim": "location",
+     "status": "VERIFIED",
+     "source": "https://en.wikipedia.org/wiki/Charles_Bridge"
+    }
+   ],
+   "board": {
+    "purpose": "say where we are",
+    "picture": "drone, the whole bridge over the river, day",
+    "role": [
+     "establishing"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "02",
+   "part": "air",
+   "place": "bridge from the air",
+   "when": "now",
+   "text": "Each December, a man lit its lamps by hand. Not in 2026.",
+   "vi": "Tháng 12 hằng năm, có một người đi thắp đèn trên cầu bằng tay. Riêng năm 2026 thì không.",
+   "facts": [
+    {
+     "claim": "no lamplighter in Advent 2026",
+     "status": "VERIFIED",
+     "source": "https://thmp.cz/aktuality/prazsky-lampar-nakonec-rozsviti-karluv-most-az-v-lednu-duvodem-je-bezpecnost-navstevniku/"
+    }
+   ],
+   "board": {
+    "purpose": "set the surprise",
+    "picture": "drone nearer, people small on the bridge",
+    "role": [
+     "establishing"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "03",
+   "part": "air",
+   "place": "bridge from the air",
+   "when": "now",
+   "text": "Why would a city send its lamplighter home?",
+   "vi": "Vì sao một thành phố lại bảo người thắp đèn của mình về nhà?",
+   "facts": [],
+   "board": {
+    "purpose": "ask the question",
+    "picture": "drone sliding along the bridge",
+    "role": [
+     "spatial"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "04",
+   "part": "down",
+   "place": "top of the bridge tower",
+   "when": "now",
+   "text": "From the top of the tower, it looks like there's plenty of room. Sixteen arches, a tower at each end, about seventeen hundred feet of stone. But it's only about thirty feet wide. Hold on to that number.",
+   "vi": "Đứng trên đỉnh tháp nhìn xuống, cứ tưởng rộng rãi lắm. Mười sáu nhịp vòm, mỗi đầu một ngọn tháp, dài hơn năm trăm mét toàn đá. Nhưng bề ngang chỉ chừng mười mét. Bạn nhớ con số ấy nhé.",
+   "facts": [
+    {
+     "claim": "516 m long, nearly 10 m wide, 16 arches, towers at both ends",
+     "status": "VERIFIED",
+     "source": "https://en.wikipedia.org/wiki/Charles_Bridge"
+    }
+   ],
+   "board": {
+    "purpose": "plant the number that explains everything",
+    "picture": "from the tower, the whole roadway full of people, castle behind",
+    "role": [
+     "establishing",
+     "spatial"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "05",
+   "part": "down",
+   "place": "Old Town end of the bridge",
+   "when": "now",
+   "text": "Most people come in from the Old Town, under that same tower. Then everybody slows down. There are musicians, there are artists, and there are thirty statues and groups of statues, all looking at you.",
+   "vi": "Phần đông đi vào từ phía Phố Cổ, dưới chính ngọn tháp ấy. Rồi ai cũng chậm bước. Có người chơi nhạc, có người vẽ tranh, và có ba mươi pho tượng, cụm tượng như đang nhìn bạn.",
+   "facts": [
+    {
+     "claim": "Old Town Bridge Tower; 30 statues and statuaries",
+     "status": "VERIFIED",
+     "source": "https://en.wikipedia.org/wiki/Charles_Bridge"
+    }
+   ],
+   "board": {
+    "purpose": "bring in the people of today",
+    "picture": "tower arch, crowd walking in, statues",
+    "role": [
+     "human",
+     "action"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "06",
+   "part": "enter",
+   "place": "middle of the bridge",
+   "when": "now",
+   "text": "About halfway across, there's usually a line. People are waiting to touch a bronze plate under Saint John of Nepomuk. The metal is dark, except where the hands go. There, it shines like gold. They say it brings you luck.",
+   "vi": "Đi chừng nửa cầu thường gặp một hàng người. Họ chờ chạm tay vào tấm đồng dưới chân tượng thánh Gioan Nepomuk. Đồng đã sẫm màu, trừ chỗ bàn tay hay chạm. Chỗ ấy sáng như vàng. Người ta bảo làm vậy sẽ gặp may.",
+   "facts": [
+    {
+     "claim": "statue about halfway, reliefs polished by hands, queue, luck",
+     "status": "SUPPORTED",
+     "source": "https://charlesbridgeprague.com/guides/charles-bridge-statues-guide/"
+    }
+   ],
+   "board": {
+    "purpose": "a habit of visitors",
+    "picture": "hands on the shining plate, people waiting",
+    "role": [
+     "human",
+     "detail"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "07",
+   "part": "inside",
+   "place": "lamps on the bridge",
+   "when": "now",
+   "text": "But look up, at the thing nobody's lining up for. There are thirty-seven lamps on this bridge, and every one of them burns gas. The city says no other bridge in the world is lit this way.",
+   "vi": "Nhưng hãy ngước lên, nhìn thứ chẳng ai xếp hàng để xem. Trên cầu có ba mươi bảy ngọn đèn, ngọn nào cũng cháy bằng khí gas. Thành phố nói trên thế giới không còn cây cầu nào thắp sáng kiểu này.",
+   "facts": [
+    {
+     "claim": "37 gas lamps on the bridge",
+     "status": "VERIFIED",
+     "source": "https://thmp.cz/aktuality/prazsky-lampar-nakonec-rozsviti-karluv-most-az-v-lednu-duvodem-je-bezpecnost-navstevniku/"
+    },
+    {
+     "claim": "the only bridge in the world lit by gas, in the words of the city",
+     "status": "SUPPORTED",
+     "source": "https://www.youtube.com/watch?v=7KjqHikTPQU (film of the City of Prague)"
+    }
+   ],
+   "board": {
+    "purpose": "turn the eye to the lamps",
+    "picture": "a lamp against the sky, castle behind",
+    "role": [
+     "detail",
+     "spatial"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "08",
+   "part": "inside",
+   "place": "lamps on the bridge",
+   "when": "now",
+   "text": "Each lamp has six little flames behind the glass. Spiders get in. So do mayflies. The lamplighter says that once, it was a swan, and the fire department had to come and get it out.",
+   "vi": "Mỗi ngọn đèn có sáu ngọn lửa nhỏ sau lớp kính. Nhện chui vào. Phù du cũng chui vào. Người thắp đèn kể có lần là một con thiên nga, phải gọi lính cứu hỏa tới gỡ ra.",
+   "facts": [
+    {
+     "claim": "six flames, spiders, mayflies, a swan freed by firefighters: told by the lamplighter",
+     "status": "SUPPORTED",
+     "source": "https://radiozurnal.rozhlas.cz/lampar-karluv-most-je-jediny-most-na-svete-osvetleny-plynem-za-rok-ponesou-ohen-8641614"
+    }
+   ],
+   "board": {
+    "purpose": "a smile, and a close look",
+    "picture": "lamp heads very close, glass and iron",
+    "role": [
+     "detail"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "09",
+   "part": "inside",
+   "place": "lamps on the bridge",
+   "when": "past",
+   "text": "Gas isn't left over from the old days. It came back. Prague's last gas lamps went electric in 1985. Then, in 2009, the bridge was being repaired, and somebody had to choose the new lights. They judged them from up at the castle. Gas won.",
+   "vi": "Đèn khí ở đây không phải đồ cũ còn sót lại. Nó đã quay về. Những ngọn đèn khí cuối cùng của Praha chuyển sang điện năm 1985. Rồi năm 2009, cầu được sửa, và phải chọn đèn mới. Người ta đứng từ trên lâu đài nhìn xuống để so. Đèn khí thắng.",
+   "facts": [
+    {
+     "claim": "last gas lamps converted in 1985; gas chosen in the 2009 repair by the look from the castle",
+     "status": "SUPPORTED",
+     "source": "https://radiozurnal.rozhlas.cz/lampar-karluv-most-je-jediny-most-na-svete-osvetleny-plynem-za-rok-ponesou-ohen-8641614"
+    },
+    {
+     "claim": "1985",
+     "status": "VERIFIED",
+     "source": "https://www.kudyznudy.cz/akce/lampar-na-karlove-moste"
+    }
+   ],
+   "board": {
+    "purpose": "the lamps are a choice",
+    "picture": "castle seen over the lamps",
+    "role": [
+     "spatial",
+     "detail"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   },
+   "explains": "why the lamps you see on the bridge today burn gas"
+  },
+  {
+   "id": "10",
+   "part": "inside",
+   "place": "lamps on the bridge",
+   "when": "now",
+   "text": "Most of the year, nobody has to light them. A control room sends a signal, and they come on by themselves. But this bridge has something other streets don't. You can switch it to manual.",
+   "vi": "Gần như cả năm chẳng ai phải thắp. Phòng điều khiển phát tín hiệu, đèn tự sáng. Nhưng cây cầu này có một thứ các phố khác không có. Nó chuyển được sang chế độ thắp tay.",
+   "facts": [
+    {
+     "claim": "lit automatically by the control centre; only the bridge can be switched to manual",
+     "status": "VERIFIED",
+     "source": "https://thmp.cz/aktuality/prazsky-lampar-nakonec-rozsviti-karluv-most-az-v-lednu-duvodem-je-bezpecnost-navstevniku/"
+    }
+   ],
+   "board": {
+    "purpose": "the hinge of the story",
+    "picture": "row of lamps along the wall, sun going down",
+    "role": [
+     "spatial",
+     "atmosphere"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "11",
+   "part": "out",
+   "place": "a square a few streets away, evening",
+   "when": "now",
+   "text": "And that's his job. Here he is a few streets away, in full uniform. Red cape, black cap, and a bamboo pole more than seven feet long.",
+   "vi": "Và đó là việc của ông. Đây là ông, ở một quảng trường cách cầu vài con phố, mặc đủ bộ đồng phục. Áo choàng đỏ, mũ đen, và cây sào tre dài hơn hai mét.",
+   "facts": [
+    {
+     "claim": "costume and 2.3 m bamboo pole",
+     "status": "VERIFIED",
+     "source": "https://www.kudyznudy.cz/akce/lampar-na-karlove-moste"
+    },
+    {
+     "claim": "filmed on Uhelny trh in the Old Town",
+     "status": "VERIFIED",
+     "source": "https://www.youtube.com/watch?v=7KjqHikTPQU (film of the City of Prague)"
+    }
+   ],
+   "board": {
+    "purpose": "meet him",
+    "picture": "lamplighter walking on wet cobbles, red cape",
+    "role": [
+     "human",
+     "action"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "12",
+   "part": "out",
+   "place": "a square a few streets away, evening",
+   "when": "now",
+   "text": "He reaches up, catches a small loop, and gives it a short pull. The gas opens, and the light comes up. In bad weather, he waits a minute and tries again. Then he walks on to the next one.",
+   "vi": "Ông với sào lên, móc vào một cái vòng nhỏ, giật nhẹ một cái. Khí mở ra, ánh đèn sáng dần. Gặp hôm thời tiết xấu, ông chờ một phút rồi thử lại. Xong lại đi tới ngọn tiếp theo.",
+   "facts": [
+    {
+     "claim": "a short pull opens and lights the gas, bad weather may need more tries",
+     "status": "VERIFIED",
+     "source": "https://thmp.cz/aktuality/prazsky-lampar-nakonec-rozsviti-karluv-most-az-v-lednu-duvodem-je-bezpecnost-navstevniku/"
+    },
+    {
+     "claim": "a loop",
+     "status": "VERIFIED",
+     "source": "https://www.youtube.com/watch?v=7KjqHikTPQU (film of the City of Prague)"
+    },
+    {
+     "claim": "about one minute before a new try",
+     "status": "VERIFIED",
+     "source": "https://www.prazskypatriot.cz/lampar-bude-rozsvecet-lucerny-na-karlove-moste-presun-na-hradcany-se-nekona/ (CTK, 14 November 2026)"
+    }
+   ],
+   "board": {
+    "purpose": "the craft, step by step",
+    "picture": "pole at the lamp, light growing, face looking up",
+    "role": [
+     "action",
+     "detail"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "13",
+   "part": "out",
+   "place": "a square a few streets away, evening",
+   "when": "past",
+   "text": "It was only meant to show people a forgotten job. Then the guidebooks found him. People followed him from lamp to lamp, filming. And that bridge is only about thirty feet wide. One city councilman said the crowd had stood still for as long as forty minutes.",
+   "vi": "Ban đầu chỉ là để cho mọi người xem một nghề đã bị lãng quên. Rồi sách du lịch biết tới ông. Người ta đi theo ông từ ngọn đèn này sang ngọn đèn khác để quay phim. Mà cây cầu chỉ rộng chừng mười mét. Một ủy viên hội đồng thành phố nói có lúc đám đông đứng yên tới bốn mươi phút.",
+   "facts": [
+    {
+     "claim": "first a demonstration, then in guidebooks",
+     "status": "VERIFIED",
+     "source": "https://www.frekvence1.cz/clanky/jan-zakovec-lampar-byla-veskrz-pozitivni-profese-protoze-prinasela-lidem-svetlo.shtml"
+    },
+    {
+     "claim": "tourists followed him to film, bridge often blocked",
+     "status": "VERIFIED",
+     "source": "https://www.blesk.cz/clanek/regiony-praha/853317/"
+    },
+    {
+     "claim": "up to 40 minutes, in the words of councillor Petr Zeman",
+     "status": "SUPPORTED",
+     "source": "https://www.prazskypatriot.cz/lampar-bude-rozsvecet-lucerny-na-karlove-moste-presun-na-hradcany-se-nekona/ (CTK, 14 November 2026)"
+    }
+   ],
+   "board": {
+    "purpose": "the trouble",
+    "picture": "crowd at night on the bridge and around the lamplighter",
+    "role": [
+     "human",
+     "action"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   },
+   "explains": "why the lamplighter is missing from the bridge this winter"
+  },
+  {
+   "id": "14",
+   "part": "night",
+   "place": "bridge at night",
+   "when": "now",
+   "text": "So in November 2026, the city moved him. No lamplighter before Christmas. He'd start on January ninth instead, in the cold, when there's room to walk.",
+   "vi": "Vì thế, tháng 11 năm 2026, thành phố dời lịch của ông. Trước Giáng sinh không có người thắp đèn. Thay vào đó, ông bắt đầu từ ngày 9 tháng 1, giữa trời lạnh, khi trên cầu đã có chỗ mà đi.",
+   "facts": [
+    {
+     "claim": "moved to 9-31 January 2027 at the request of the city",
+     "status": "VERIFIED",
+     "source": "https://thmp.cz/aktuality/prazsky-lampar-nakonec-rozsviti-karluv-most-az-v-lednu-duvodem-je-bezpecnost-navstevniku/"
+    }
+   ],
+   "board": {
+    "purpose": "the decision",
+    "picture": "snow on the bridge at night, few people, lamps burning",
+    "role": [
+     "atmosphere"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "15",
+   "part": "night",
+   "place": "bridge at night",
+   "when": "now",
+   "text": "Here's the funny part. The lamps never needed him. They come on every night, man or no man. We're the ones who wanted to see somebody do it.",
+   "vi": "Điều buồn cười là thế này. Đèn chưa bao giờ cần tới ông. Đêm nào chúng cũng sáng, có người hay không có người. Chính chúng ta mới là người muốn thấy có ai đó thắp lên.",
+   "facts": [
+    {
+     "claim": "lamps are lit automatically",
+     "status": "VERIFIED",
+     "source": "https://thmp.cz/aktuality/prazsky-lampar-nakonec-rozsviti-karluv-most-az-v-lednu-duvodem-je-bezpecnost-navstevniku/"
+    }
+   ],
+   "board": {
+    "purpose": "the discovery",
+    "picture": "lamps lit along the empty bridge",
+    "role": [
+     "atmosphere",
+     "detail"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  },
+  {
+   "id": "16",
+   "part": "night",
+   "place": "bridge at night",
+   "when": "now",
+   "text": "So why would a city send its lamplighter home? He had too many fans, and only about thirty feet of bridge to fit them on.",
+   "vi": "Vậy vì sao một thành phố lại bảo người thắp đèn của mình về nhà? Vì người mê xem ông thì quá đông, mà bề ngang cây cầu chỉ có chừng mười mét.",
+   "facts": [
+    {
+     "claim": "moved because of the crowd",
+     "status": "VERIFIED",
+     "source": "https://thmp.cz/aktuality/prazsky-lampar-nakonec-rozsviti-karluv-most-az-v-lednu-duvodem-je-bezpecnost-navstevniku/"
+    }
+   ],
+   "board": {
+    "purpose": "answer and last picture",
+    "picture": "the whole lit bridge and its reflection, held after the last word",
+    "role": [
+     "final"
+    ],
+    "can": "HIGH",
+    "instead": ""
+   }
+  }
+ ]
+}

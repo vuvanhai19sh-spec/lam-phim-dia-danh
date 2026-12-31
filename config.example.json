@@ -1,0 +1,6 @@
+{
+ "venv": "D:/claude mới/tools_ext/analysis_venv/Scripts/python.exe",
+ "hf_home": "D:/cache/huggingface",
+ "tts_code": "D:/cache/ming_tts",
+ "tts_model": "D:/cache/ming_tts_05b"
+}

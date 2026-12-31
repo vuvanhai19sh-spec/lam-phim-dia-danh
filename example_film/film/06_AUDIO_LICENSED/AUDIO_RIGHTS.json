@@ -1,0 +1,104 @@
+{
+ "music": {
+  "file": "Wildflowers.mp3",
+  "title": "Wildflowers",
+  "creator": "Scott Buckley",
+  "original_url": "https://www.scottbuckley.com.au/library/wildflowers/",
+  "download_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/12/Wildflowers.mp3",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "terms_url": "https://www.scottbuckley.com.au/library/using-this-music/",
+  "commercial_use": "Yes",
+  "attribution_required": "Yes, in the YouTube description",
+  "attribution": "'Wildflowers' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+  "edits": "trimmed, level adjusted, mixed under narration",
+  "note": "A copyright claim is likely if the credit line is missing. Never register the film's audio with Content ID.",
+  "read": "2026-12-23"
+ },
+ "ambience": [
+  {
+   "file": "bsb_0908.mp3",
+   "title": "Wind in Tall Grass",
+   "original_url": "https://bigsoundbank.com/wind-in-tall-grass-s0908.html"
+  },
+  {
+   "file": "bsb_town.mp3",
+   "title": "Village, city center #1",
+   "original_url": "https://bigsoundbank.com/village-city-center-1-s1346.html"
+  },
+  {
+   "file": "bsb_sea.mp3",
+   "title": "Small waves, rocks and beach",
+   "original_url": "https://bigsoundbank.com/small-waves-rocks-and-beach-s1445.html"
+  },
+  {
+   "file": "bsb_fireworks.mp3",
+   "title": "Fireworks far Away",
+   "original_url": "https://bigsoundbank.com/fireworks-far-away-s1050.html",
+   "license_line": "CC0 (public domain): Free and royalty-free",
+   "read": "2026-12-23"
+  },
+  {
+   "file": "bsb_station.mp3",
+   "title": "Train in Station #1",
+   "original_url": "https://bigsoundbank.com/train-in-station-1-s2723.html",
+   "license_line": "CC0 (public domain): Free and royalty-free",
+   "read": "2026-12-23"
+  },
+  {
+   "file": "bsb_tram.mp3",
+   "title": "Tram Passing #1",
+   "original_url": "https://bigsoundbank.com/tram-passing-1-s3539.html",
+   "license_line": "CC0 (public domain): Free and royalty-free",
+   "read": "2026-12-23"
+  },
+  {
+   "file": "bsb_crowd.mp3",
+   "title": "Crowd of 50-60 People #1",
+   "original_url": "https://bigsoundbank.com/crowd-of-50-60-people-1-s3515.html",
+   "license_line": "CC0 (public domain): Free and royalty-free",
+   "read": "2026-12-23"
+  },
+  {
+   "file": "bsb_0219.mp3",
+   "title": "Small waterfall #2",
+   "original_url": "https://bigsoundbank.com/small-waterfall-2-s0219.html",
+   "license_line": "CC0 (public domain): Free and royalty-free",
+   "read": "2026-12-30"
+  },
+  {
+   "file": "bsb_0996.mp3",
+   "title": "Mini waterfall",
+   "original_url": "https://bigsoundbank.com/mini-waterfall-s0996.html",
+   "license_line": "CC0 (public domain): Free and royalty-free",
+   "read": "2026-12-30"
+  },
+  {
+   "file": "bsb_0507.mp3",
+   "title": "Small Cascade",
+   "original_url": "https://bigsoundbank.com/small-cascade-s0507.html",
+   "license_line": "CC0 (public domain): Free and royalty-free",
+   "read": "2026-12-30"
+  },
+  {
+   "file": "bsb_3222.mp3",
+   "title": "Mountain stream #7",
+   "original_url": "https://bigsoundbank.com/mountain-stream-7-s3222.html",
+   "license_line": "CC0 (public domain): Free and royalty-free",
+   "read": "2026-12-30"
+  }
+ ],
+ "ambience_common": {
+  "creator": "Joseph SARDIN",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "terms_url": "https://bigsoundbank.com/licenses.html",
+  "commercial_use": "Yes",
+  "attribution_required": "No",
+  "read": "2026-12-23",
+  "note": "Not recorded in Porto."
+ },
+ "voice": {
+  "what": "synthetic narration made with Chatterbox TTS"
+ }
+}

@@ -1,0 +1,2 @@
+get(){ i=$1; [ -s px/$i.mp4 ] && return; u=$(curl -sI -A "Mozilla/5.0" "https://www.pexels.com/download/video/$i/" | tr -d '\r' | sed -n 's/^[Ll]ocation: //p'); [ -z "$u" ] && { echo "$i NOURL"; return; }; curl -sfL --retry 3 -A "Mozilla/5.0" -o px/$i.part "$u" && mv px/$i.part px/$i.mp4 && echo "$i $u" >> px_urls.txt || echo "$i FAIL"; sleep 1; }
+export -f get; tr ' ' '\n' < px2.txt | xargs -P 6 -I{} bash -c 'get {}'; ls px/*.mp4 | wc -l; du -sh px

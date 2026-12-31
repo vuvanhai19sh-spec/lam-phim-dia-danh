@@ -1,0 +1,144 @@
+{
+ "project_id": "porto",
+ "title": "Porto",
+ "lines": [
+  {
+   "line_id": "01",
+   "text": "This is Porto, in northern Portugal, where the Douro River reaches the Atlantic.",
+   "translation": "Đây là Porto, ở miền bắc Bồ Đào Nha, nơi sông Douro ra tới Đại Tây Dương.",
+   "part": "Mở đầu"
+  },
+  {
+   "line_id": "02",
+   "text": "The old city spills down its hills to the water, one roof below another.",
+   "translation": "Khu phố cổ đổ xuống theo sườn đồi tới mép nước, mái này nằm dưới mái kia.",
+   "part": "Mở đầu"
+  },
+  {
+   "line_id": "03",
+   "text": "For more than a thousand years, it has lived by that river.",
+   "translation": "Hơn một nghìn năm nay, thành phố sống nhờ dòng sông ấy.",
+   "part": "Mở đầu"
+  },
+  {
+   "line_id": "04",
+   "text": "Seen from above, the old town is mostly roof, clay tiles set at every angle.",
+   "translation": "Nhìn từ trên cao, phố cổ gần như toàn mái, những viên ngói đất nung nghiêng đủ hướng.",
+   "part": "Con dốc"
+  },
+  {
+   "line_id": "05",
+   "text": "On the ground, it turns into stairs, alleys, and lanes that still follow their medieval lines.",
+   "translation": "Xuống mặt đất, nó thành bậc thang, ngõ nhỏ và lối đi vẫn theo nếp thời Trung cổ.",
+   "part": "Con dốc"
+  },
+  {
+   "line_id": "06",
+   "text": "The houses stand tall and narrow, shoulder to shoulder, all the way to the quay.",
+   "translation": "Nhà cao và hẹp, đứng sát vai nhau, xuống tận bến sông.",
+   "part": "Con dốc"
+  },
+  {
+   "line_id": "07",
+   "text": "The city is built of gray granite, in its walls, its steps, its doorframes.",
+   "translation": "Thành phố dựng bằng đá granite xám, ở tường, ở bậc thềm, ở khung cửa.",
+   "part": "Đá xám và gạch màu"
+  },
+  {
+   "line_id": "08",
+   "text": "Against all that stone, people here put color.",
+   "translation": "Trên nền đá ấy, người Porto đặt màu sắc.",
+   "part": "Đá xám và gạch màu"
+  },
+  {
+   "line_id": "09",
+   "text": "Glazed tiles called azulejos spread over its house fronts in the nineteenth century, and later over whole church walls.",
+   "translation": "Gạch men gọi là azulejo phủ lên mặt tiền nhà từ thế kỷ 19, rồi phủ kín cả tường nhà thờ.",
+   "part": "Đá xám và gạch màu"
+  },
+  {
+   "line_id": "10",
+   "text": "In São Bento station, about twenty thousand of them greet people catching a train.",
+   "translation": "Trong ga São Bento, khoảng hai mươi nghìn viên đón những người đi tàu.",
+   "part": "Đá xám và gạch màu"
+  },
+  {
+   "line_id": "13",
+   "text": "From the old town, an iron arch crosses the river in a single leap.",
+   "translation": "Từ phố cổ, một vòm sắt vượt sông chỉ bằng một nhịp.",
+   "part": "Cây cầu"
+  },
+  {
+   "line_id": "14",
+   "text": "The Dom Luís Bridge opened in 1886, designed by Théophile Seyrig, once a partner of Gustave Eiffel.",
+   "translation": "Cầu Dom Luís khánh thành năm 1886, do Théophile Seyrig thiết kế, người từng là cộng sự của Gustave Eiffel.",
+   "part": "Cây cầu"
+  },
+  {
+   "line_id": "15",
+   "text": "Trains and walkers share the top deck, high above the boats.",
+   "translation": "Tàu điện và người đi bộ chung nhau tầng trên, cao hẳn phía trên thuyền bè.",
+   "part": "Cây cầu"
+  },
+  {
+   "line_id": "16",
+   "text": "On the far bank is another city, Vila Nova de Gaia, where port wine comes to rest.",
+   "translation": "Bờ bên kia là một thành phố khác, Vila Nova de Gaia, nơi rượu Port về nằm nghỉ.",
+   "part": "Rượu vang Port"
+  },
+  {
+   "line_id": "17",
+   "text": "The grapes grow far up the valley, and for generations, flat-bottomed boats called rabelos carried the barrels down.",
+   "translation": "Nho trồng tít trên thượng nguồn, và qua nhiều đời, những chiếc thuyền đáy bằng gọi là rabelo chở thùng rượu xuôi dòng.",
+   "part": "Rượu vang Port"
+  },
+  {
+   "line_id": "18",
+   "text": "Here, near the ocean, the wine ages slowly in cool cellars.",
+   "translation": "Ở đây, gần biển, rượu chín chậm trong những hầm mát.",
+   "part": "Rượu vang Port"
+  },
+  {
+   "line_id": "20",
+   "text": "Back across the river, the day is unhurried: coffee in the square, friends on the quay, an old tram heading for the sea.",
+   "translation": "Trở về bên này sông, ngày trôi thong thả: ly cà phê ngoài quảng trường, bạn bè trên bến, chuyến tàu điện cũ chạy ra biển.",
+   "part": "Người Porto"
+  },
+  {
+   "line_id": "21",
+   "text": "And on one night each June, the feast of São João, fireworks go up over the water.",
+   "translation": "Và mỗi năm một đêm tháng Sáu, lễ São João, pháo hoa bắn lên trên mặt nước.",
+   "part": "Người Porto"
+  },
+  {
+   "line_id": "22",
+   "text": "Strangers tap each other on the head with plastic hammers, for luck.",
+   "translation": "Người lạ gõ búa nhựa lên đầu nhau, để lấy may.",
+   "part": "Người Porto"
+  },
+  {
+   "line_id": "23",
+   "text": "Toward evening, the river widens and slips into the Atlantic.",
+   "translation": "Về chiều, dòng sông mở rộng rồi tan vào Đại Tây Dương.",
+   "part": "Kết"
+  },
+  {
+   "line_id": "24",
+   "text": "Long ago, a settlement here was called Portus Cale.",
+   "translation": "Ngày xưa, một khu định cư ở đây có tên Portus Cale.",
+   "part": "Kết"
+  },
+  {
+   "line_id": "25",
+   "text": "Those two words are said to be where the name Portugal comes from.",
+   "translation": "Người ta nói rằng tên Portugal bắt nguồn từ hai chữ ấy.",
+   "part": "Kết"
+  },
+  {
+   "line_id": "26",
+   "text": "A country may have taken its name from this harbor. The harbor is still here, with its lights on the water.",
+   "translation": "Có thể cả một đất nước đã lấy tên từ bến cảng này. Bến cảng vẫn ở đây, ánh đèn soi trên mặt nước.",
+   "part": "Kết"
+  }
+ ]
+}

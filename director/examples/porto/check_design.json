@@ -1,0 +1,8 @@
+[
+ {
+  "severity": "WARN",
+  "code": "TIME_BACK",
+  "at": "P39",
+  "text": "Lùi giờ từ NIGHT về SUNSET"
+ }
+]

@@ -1,0 +1,1 @@
+set -o pipefail; rm -f pre.log; export PYTHONIOENCODING=utf8; python storyb.py >/dev/null && python mkfacts.py && python filmb.py prep 2>&1 | tail -3 && python "@SKILL@/qc/scripts/gate.py" pre . > pre.log 2>&1; cut -c1-300 pre.log

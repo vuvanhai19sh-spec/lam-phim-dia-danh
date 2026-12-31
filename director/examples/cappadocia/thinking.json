@@ -1,0 +1,312 @@
+[
+ {
+  "line_id": "01",
+  "subject": "Cappadocia",
+  "action": "trải rộng",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Cho thấy ngay một nơi không giống đâu khác.",
+  "must_see": [
+   "Toàn cảnh thung lũng ban ngày"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "02",
+  "subject": "Đá và nhà",
+  "action": "là một",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Ý chính của phim: đá vừa để ngắm, vừa để ở.",
+  "must_see": [
+   "Vùng đá rộng",
+   "Đá có cửa và cầu thang"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "03",
+  "subject": "Lối mòn",
+  "action": "dẫn vào trong",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Mời người xem bước vào bằng chính mắt mình.",
+  "must_see": [
+   "Lối mòn nhìn từ tầm người đi"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "04",
+  "subject": "Đất núi lửa",
+  "action": "cứng lại thành đá",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Hiểu vì sao đá ở đây mềm.",
+  "must_see": [
+   "Núi hình nón ở chân trời",
+   "Cận mặt đá xốp"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "05",
+  "subject": "Nước và gió",
+  "action": "cắt đá",
+  "location": "UNKNOWN",
+  "time_of_day": "DAY",
+  "meaning": "Thấy dấu vết của thời gian dài.",
+  "must_see": [
+   "Khe sâu nhìn từ trên",
+   "Sườn đá uốn nếp"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "06",
+  "subject": "Cột đá",
+  "action": "đứng thành hàng",
+  "location": "UNKNOWN",
+  "time_of_day": "DAY",
+  "meaning": "Gọi tên hình ảnh nổi tiếng nhất vùng.",
+  "must_see": [
+   "Nhiều cột đá đứng cạnh nhau"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "07",
+  "subject": "Mũ đá cứng",
+  "action": "che phần mềm bên dưới",
+  "location": "UNKNOWN",
+  "time_of_day": "DAY",
+  "meaning": "Giải thích hình dáng lạ bằng một chi tiết nhìn thấy được.",
+  "must_see": [
+   "Cột đá đội mũ",
+   "Cận mũ đá"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "08",
+  "subject": "Người dưới chân cột",
+  "action": "ngước lên",
+  "location": "UNKNOWN",
+  "time_of_day": "DAY",
+  "meaning": "Có con người mới biết đá lớn cỡ nào.",
+  "must_see": [
+   "Người đứng cạnh cột đá"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "09",
+  "subject": "Vách đá",
+  "action": "được khoét thành nhà",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Đá đổi vai: từ cảnh thành nhà.",
+  "must_see": [
+   "Vách đá nhiều ô khoét"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "10",
+  "subject": "Ô cửa đá",
+  "action": "mở ra căn phòng",
+  "location": "UNKNOWN",
+  "time_of_day": "DAY",
+  "meaning": "Nhìn được vào trong nhà người xưa.",
+  "must_see": [
+   "Cận ô cửa",
+   "Căn phòng phía sau cửa"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "11",
+  "subject": "Sườn đồi",
+  "action": "rỗng nhiều tầng",
+  "location": "UNKNOWN",
+  "time_of_day": "DAY",
+  "meaning": "Từ một nhà thành cả một làng thẳng đứng.",
+  "must_see": [
+   "Nhiều tầng cửa trên một sườn đồi"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "12",
+  "subject": "Uçhisar",
+  "action": "vươn lên khỏi thị trấn",
+  "location": "Uçhisar",
+  "time_of_day": "DAY",
+  "meaning": "Khối đá lớn nhất trong phim, trông như pháo đài.",
+  "must_see": [
+   "Uçhisar nhìn từ xa",
+   "Uçhisar nhìn từ chân"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "13",
+  "subject": "Nhà đá",
+  "action": "tụ lại dưới vách",
+  "location": "UNKNOWN",
+  "time_of_day": "DAY",
+  "meaning": "Nối nhà xưa với nơi người ta đang sống.",
+  "must_see": [
+   "Nhà xây áp vào vách đá"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "14",
+  "subject": "Phố và mái nhà",
+  "action": "len giữa cột đá",
+  "location": "UNKNOWN",
+  "time_of_day": "DAY",
+  "meaning": "Cũ và mới ở chung một chỗ.",
+  "must_see": [
+   "Cột đá giữa các mái nhà",
+   "Con phố có người"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "15",
+  "subject": "Người dân và khách",
+  "action": "gặp nhau",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Cho vùng đá có tiếng người.",
+  "must_see": [
+   "Người nói chuyện cạnh đá"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "16",
+  "subject": "Mảnh đất trồng",
+  "action": "có người đi giữa",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Đất khô vẫn nuôi được cây.",
+  "must_see": [
+   "Hàng cây trên đất nhạt"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "17",
+  "subject": "Ngựa",
+  "action": "chở người qua thung lũng",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Chuyển động sống giữa đá đứng yên.",
+  "must_see": [
+   "Cận đầu ngựa",
+   "Người cưỡi trên lối mòn"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "18",
+  "subject": "Thung lũng Ihlara",
+  "action": "xanh lên",
+  "location": "Ihlara",
+  "time_of_day": "DAY",
+  "meaning": "Bất ngờ: vùng đá khô cũng có màu xanh.",
+  "must_see": [
+   "Cây xanh dưới vách đá"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "19",
+  "subject": "Nhà thờ trong đá",
+  "action": "có tranh kín tường",
+  "location": "UNKNOWN",
+  "time_of_day": "INDOOR",
+  "meaning": "Đi từ bên ngoài thô vào bên trong tinh xảo.",
+  "must_see": [
+   "Mặt ngoài nhà thờ",
+   "Bên trong có tranh"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "20",
+  "subject": "Tranh tường",
+  "action": "còn màu",
+  "location": "UNKNOWN",
+  "time_of_day": "INDOOR",
+  "meaning": "Chạm vào thời gian qua một gương mặt.",
+  "must_see": [
+   "Cận gương mặt trong tranh"
+  ],
+  "names_detail": true
+ },
+ {
+  "line_id": "21",
+  "subject": "Du khách",
+  "action": "ngồi ngắm",
+  "location": "Cappadocia",
+  "time_of_day": "DAY",
+  "meaning": "Cho phim một nhịp nghỉ.",
+  "must_see": [
+   "Người ngồi trước cảnh rộng"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "22",
+  "subject": "Khí cầu",
+  "action": "trôi qua thung lũng",
+  "location": "Cappadocia",
+  "time_of_day": "DAWN",
+  "meaning": "Chỉ là một cách ngắm, không phải cả vùng đất.",
+  "must_see": [
+   "Khí cầu nhỏ trên thung lũng rộng"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "23",
+  "subject": "Nắng chiều",
+  "action": "nhuộm vàng đá",
+  "location": "UNKNOWN",
+  "time_of_day": "SUNSET",
+  "meaning": "Cùng một tảng đá, đổi màu theo giờ.",
+  "must_see": [
+   "Mặt đá trong nắng thấp"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "24",
+  "subject": "Ánh sáng cuối",
+  "action": "tắt dần",
+  "location": "UNKNOWN",
+  "time_of_day": "SUNSET",
+  "meaning": "Lắng xuống trước lời cuối.",
+  "must_see": [
+   "Mặt trời chạm chân trời"
+  ],
+  "names_detail": false
+ },
+ {
+  "line_id": "25",
+  "subject": "Đèn trong thị trấn",
+  "action": "bật giữa đá",
+  "location": "Cappadocia",
+  "time_of_day": "NIGHT",
+  "meaning": "Con người vẫn ở đây, như bao đời.",
+  "must_see": [
+   "Ánh đèn một ngôi nhà",
+   "Cả thị trấn lên đèn"
+  ],
+  "names_detail": false
+ }
+]
