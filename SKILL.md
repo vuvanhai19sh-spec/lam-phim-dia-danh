@@ -14,6 +14,7 @@ This is the only skill for these films. It replaces `film-qc` (now `qc/`) and `d
 | `references/shots.md`, `director/` | how a director thinks about a scene, and the program that refuses skipped steps | before the search for footage |
 | `references/footage.md`, `voice.md`, `upload.md` | sources and tools, the voice, publication and comment | at that step |
 | `private/` | only on the owner's computer, never in the public repository: `films.md` (every film so far, good and wrong clips), `owner_rules.md` (every decision with its reason), `channel.md` (posting habits, growth numbers) | if it exists: before a new landmark, when a rule is unclear, when posting |
+| `references/briefs/` | the owner's original briefs, word for word; `README.md` there says which part is in force and what replaced the rest | when a rule is unclear |
 | `references/lessons.md`, `references/library/` | lessons, style guide, editing and sound rules, studies of other channels | when the story or the rhythm is weak |
 | `youtube/` | guides for titles, chapters, comments, retention, ideas (`<name>/GUIDE.md`; scores are hints, not proof; `yt-edit` is not for these films) | for texts and growth |
 | `scripts/` | `new_film.py` makes a film folder, `lib/` search, download and edit modules | |

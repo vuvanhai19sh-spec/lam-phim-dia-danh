@@ -1,5 +1,7 @@
 # Cinematic Destination Films: master specification v1.0 (owner, 2026-12-22)
 
+> Older than `qc/references/content.md` (2026-12-30) and `frame.md`. Where they differ, those two win: a central question is wanted again, the opening is fixed, the voice starts at once.
+
 **One video. One place. A cinematic experience.** This replaces v0.2 ("one place, one question"), kept in `archive/`.
 
 ## Dropped
