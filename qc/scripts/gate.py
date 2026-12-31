@@ -166,8 +166,10 @@ ZOOMS = (1, 1.02, 1.04, 1.06, 1.08, 1.1)
 
 
 def tips(F):
-    """for nine pictures of the shot: the smallest zoom of the renderer that cuts the tip off (9 when none does) and how calm the sky is"""
-    out = []
+    """for nine pictures of the shot: the smallest zoom of the renderer that cuts the tip off (9 when none does) and how calm the sky is.
+    A camera that stands still sees the tip in one place and clouds in nine: the middle value of the nine pictures keeps the building and wipes the clouds away (Burj Khalifa: a gap between racing clouds above the spire was taken for a cut tip)"""
+    out = []; low = [np.asarray(g, np.float32)[len(g) * 3 // 5:].ravel() for g in F]
+    if len(F) > 4 and min(x.std() for x in low) > 1 and min(np.corrcoef(low[0], x)[0, 1] for x in low[1:]) > .97: F = [np.median(np.asarray(F), 0).astype(np.uint8)] * len(F)
     for g in F:
         h, w = g.shape; out.append(next(([z, round(c, 2)] for z in ZOOMS if (c := tip_cut(g if z == 1 else cv2.resize(cv2.getRectSubPix(g, (int(w / z), int(h / z)), ((w - 1) / 2, (h - 1) / 2)), (640, 360), interpolation=cv2.INTER_AREA)))), [9, 0]))
     return out
@@ -234,10 +236,10 @@ def turns(M, q, add, limit=2.5):
 
 
 def analyse(D, S):
-    G = D / "_gate"; T = G / "stills"; T.mkdir(parents=True, exist_ok=True); C = load(G / "probe22.json", {}); todo = [s for s in S if sig(s) not in C]
+    G = D / "_gate"; T = G / "stills"; T.mkdir(parents=True, exist_ok=True); C = load(G / "probe23.json", {}); todo = [s for s in S if sig(s) not in C]
     if todo:
         with ProcessPoolExecutor(6) as e: C.update(e.map(probe, [(s, str(T)) for s in todo]))
-        (G / "probe22.json").write_text(json.dumps(C), encoding="utf-8")
+        (G / "probe23.json").write_text(json.dumps(C), encoding="utf-8")
     return C
 
 

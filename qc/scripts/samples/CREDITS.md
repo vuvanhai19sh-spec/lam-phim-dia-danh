@@ -11,3 +11,4 @@ Small still pictures from clips, kept as test cases. `source` = the clip, `film`
 - film21_false_and_true_repeat: small grey pictures from https://www.pexels.com/video/35759332/ and https://www.pexels.com/video/38045853/ (Pexels License) and from United Globe, https://www.youtube.com/watch?v=6rUObeNOQ2U (Creative Commons Attribution, YouTube label)
 - film21_slate_sky: from United Globe, https://www.youtube.com/watch?v=6rUObeNOQ2U (Creative Commons Attribution, YouTube label)
 - burj_cannon: small grey pictures from Taha AlEmadi, https://www.youtube.com/watch?v=YcZCYSGApSg (Creative Commons Attribution, YouTube label)
+- burj_clouds: nine small grey pictures of a Pexels clip, https://www.pexels.com/video/18637270/ (Pexels License)

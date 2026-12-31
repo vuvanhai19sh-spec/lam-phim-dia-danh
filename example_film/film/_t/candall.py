@@ -7,7 +7,7 @@ def rd(l):
     n,c,t,v,k,b=(l.split('|')+['']*6)[:6];return n,dict(src=(next(q.as_posix() for q in Path('../02_FOOTAGE/yt').glob(c[3:]+'.*') if q.suffix in ('.mp4','.webm')) if c[:3]=='yt/' else FT+c+'.mp4'),source_in=float(t),speed=float(v or 1),crop=eval(k) if k else None,stab=eval(b) if b else None,push=0,frames=147)
 if __name__=='__main__':
     A=[rd(l.strip()) for l in open(sys.argv[1]) if l.strip()];C=json.loads((T/'c.json').read_text()) if (T/'c.json').exists() else {};todo=[s for _,s in A if g.sig(s) not in C]
-    with ProcessPoolExecutor(5) as e:
+    with ProcessPoolExecutor(4) as e:
         for n_,r_ in enumerate(e.map(g.probe,[(s,str(T)) for s in todo])):C.update([r_]);(n_%6==5) and (T/'c.json').write_text(json.dumps(C))
     (T/'c.json').write_text(json.dumps(C));N=T/'now';shutil.rmtree(N,ignore_errors=True);N.mkdir()
     for i,(n,s) in enumerate(A):
@@ -25,6 +25,7 @@ if __name__=='__main__':
         if r['have']<r['need']-.5:bad.append(f"SHORT {r['have']}/{r['need']}")
         if r['px']<760:bad.append('SOFT')
         print(f"{n:14} in{j(0)} out{j(1)} px{r['px']}",' '.join(bad),flush=True)
+    if __import__('os').environ.get('NOPAIR'):sys.exit()      # only the single pieces: seconds instead of minutes
     subprocess.run([g.VENV,'@SKILL@/qc/scripts/clipvec.py',str(N),str(T/'v.npy')],check=True,stderr=-3);E=np.load(T/'v.npy').reshape(len(A),3,-1);f=lambda i:[str(N/f'{i:03d}_{q}.jpg') for q in 'abc'];R=[]
     for a in range(len(A)):
         for b in range(a+1,len(A)):

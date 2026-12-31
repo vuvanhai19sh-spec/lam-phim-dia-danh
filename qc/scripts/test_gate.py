@@ -98,6 +98,10 @@ class Gate(unittest.TestCase):
     def test_film15_jump_cut_inside_one_scene(self):      # same sky and deck on both sides of the cut: the pictures stay alike
         r = np.random.default_rng(3); base = np.repeat(np.linspace(240, 60, 360)[:, None], 640, 1); d = np.kron(r.integers(-40, 40, (9, 16)), np.ones((40, 40))); a, b = (np.clip(base + k * d, 0, 255).astype(np.uint8) for k in (1, -.6))
         self.assertGreater(np.corrcoef(a.ravel(), b.ravel())[0, 1], .7); self.assertEqual(g.cuts(np.array([a] * 8 + [b] * 8)), [7])
+    def test_burj_racing_clouds_are_no_cut_tip(self):      # the spire stands 30 of 1080 lines below the edge, the camera never moved
+        x = cv2.imdecode(np.fromfile(Path(__file__).parent / "samples/burj_clouds.jpg", np.uint8), 0); F = [x[360 * (i // 3):360 * (i // 3 + 1), 640 * (i % 3):640 * (i % 3 + 1)] for i in range(9)]; s, w = dict(frames=147), dict(whole=True)
+        self.assertTrue(any(g.tip_cut(y) for y in F)); self.assertEqual(g.top_cut(s, w, g.tips(F)), [])
+        self.assertEqual(len(g.top_cut(s, w, g.tips([cv2.resize(y[24:, 21:619], (640, 360)) for y in F]))), 9)      # the same pictures without their upper edge: the tip is really gone
     def test_burj_a_cannon_shot_is_no_cut(self):      # the flash of the shot fills two pictures, then smoke hides half of the drawing; the camera never stopped
         x = cv2.imdecode(np.fromfile(Path(__file__).parent / "samples/burj_cannon.jpg", np.uint8), 0); F = np.array([x[108 * (i // 8):108 * (i // 8 + 1), 192 * (i % 8):192 * (i % 8 + 1)] for i in range(48)]); self.assertEqual(g.jumps(F), ([], [24, 25]))
         self.assertEqual([len(y) for y in g.around(F)], [25, 20]); other = np.array([y[:, ::-1] for y in F[27:]]); self.assertTrue(g.cuts(np.concatenate([F[:27], other])))      # another picture behind the same flash is a cut
