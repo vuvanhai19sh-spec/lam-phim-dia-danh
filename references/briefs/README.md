@@ -13,3 +13,4 @@ The original texts (Vietnamese) behind the rules of this skill. The rules in `qc
 | `07_content_direction.md` | content map of a place | replaced by 01: one landmark and one question instead of a whole place; still useful for research |
 | `08_style_guide_v02.md`, `09_style_guide_addendum.md` | modern colour footage only, 4.9 s, rights record, job of every shot, when a rule may change | in force where `frame.md` says nothing else; maps are no longer used |
 | `10_master_task.md` | the first order: the whole production system | history; archive films, maps and stills in it are dropped |
+| `11_giao_an_raw.jpg` | the mind map GIAO AN RAW, Director Brain v1.0: shot types, six sides, movement, order in space and time, coverage, ten rules of editing | **in force**, `references/shots.md`, `qc/references/frame.md` and the program in `director/`; lengths of shots: always at most 4.9 s; sources: free ones only |
